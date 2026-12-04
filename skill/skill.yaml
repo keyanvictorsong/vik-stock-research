@@ -1,0 +1,5 @@
+name: "deep_value_multi_cycle_analysis"
+title: "深度价值 + 多周期投资分析"
+description: "对指定公司或股票做深度在线研究，区分长期基本面、大周期、事件交易和技术面，判断是否高质量且明显低估，并给出评分、仓位纪律和证伪条件。"
+category: "Finance and investing"
+include_in_prompt: true

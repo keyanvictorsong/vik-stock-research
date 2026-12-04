@@ -1,0 +1,52 @@
+ticker,company,score,confidence,base_value,conservative_value,bear_value,tier1,tier2,tier3,position_cap,last_updated,status,company_page,latest_report
+NVDA,NVIDIA（英伟达）,67,中低,225,165,105-115,150-160,128-138,102-112,8%,2026-11-17,档位暂停，待确认后生效,stocks/ai-semiconductors/NVDA.md,2026-11-17-Ethan-NVDA-Q3财报-增量复核.md
+GOOGL,Alphabet（谷歌）,70,,290-300,,,295,260-275,210-235,,2026-11-02,现行结论,stocks/mega-tech/GOOGL.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
+MSFT,Microsoft（微软）,66,,500-520,,,440-455,380-400,,,2026-11-02,现行结论,stocks/mega-tech/MSFT.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
+META,Meta Platforms,59,,590,480,,500-525,435-460,375-400,,2026-11-14,档位为旧股口径,stocks/mega-tech/META.md,2026-11-14-美投-META-Q3-增量复核.md
+AMZN,Amazon（亚马逊）,73,中高,275,220,,240-250,210-220,182-192,,2026-11-14,现行结论,stocks/mega-tech/AMZN.md,2026-11-14-美投-AMZN-Q3-增量复核.md
+HOOD,Robinhood,57,,66,,,46.20,39.60,39.60,,2026-11-04,长期专项；观察区54-66；档位为价格上限口径,stocks/fintech/HOOD.md,2026-11-04-Ethan-HOOD-财报复核.md
+CBRS,Cerebras Systems,53,低,98,72,,68-72,58-62,45-50,,2026-11-11,11-12财报确认通过,stocks/ai-compute-cloud/CBRS.md,2026-11-11-新云组-NBIS_IREN_CRWV_CBRS.md
+CRWV,CoreWeave,39,,,,,,,,,2026-11-11,回避，无买入价,stocks/ai-compute-cloud/CRWV.md,2026-11-11-CRWV-营收夸大核查.md
+VRT,Vertiv,67,,185,130,,140-150,115-125,90-100,,2026-11-04,现行结论,stocks/ai-power-energy/VRT.md,2026-11-04-卓野-AI电力股暴跌-多股分析.md
+CEG,Constellation Energy,70,中高,260,200,,190-200,160-170,130-140,,2026-11-09,现行结论,stocks/ai-power-energy/CEG.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
+VST,Vistra,66,,140-145,105,,100-108,85-92,70-78,,2026-11-04,现行结论,stocks/ai-power-energy/VST.md,2026-11-04-卓野-AI电力股暴跌-多股分析.md
+GEV,GE Vernova,65,,840,575,,640-690,540-580,430-470,,2026-11-04,现行结论,stocks/ai-power-energy/GEV.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
+AVGO,Broadcom（博通）,76,中,360,215,,255-270,210-225,150-165,10%,2026-11-05,第一档财报前触发只加半量,stocks/ai-semiconductors/AVGO.md,2026-11-05_AVGO_深度分析.md
+CHKP,Check Point Software,70,中,175,120,,140-150,125-135,110-120,2-4%,2026-11-05,现行结论,stocks/cybersecurity/CHKP.md,2026-11-05_CHKP_深度分析.md
+ANET,Arista Networks,67,中,175,130,,158-166,128-136,95-105,4%,2026-11-25,现行结论,stocks/ai-semiconductors/ANET.md,2026-11-25-ANET-第一档触发增量重跑.md
+AMD,Advanced Micro Devices,63,中,480,270,,390-410,295-315,205-225,3%,2026-11-26,现行结论,stocks/ai-semiconductors/AMD.md,2026-11-26-AMD-第一档触发增量重跑.md
+RKLB,Rocket Lab,51,中,19,12,,20-23,13-15,8-10,1.5-2%,2026-11-21,现行结论,stocks/space/RKLB.md,2026-11-21-健博-RKLB-全框架分析.md
+DELL,Dell Technologies（戴尔）,58,中,270,215,,195-215,155-170,115-130,2%,2026-11-25,现行结论,stocks/servers-storage/DELL.md,2026-11-25-Ethan-DELL-HPE-服务器与存储分析.md
+HPE,Hewlett Packard Enterprise,54,,,,,,,,,2026-11-25,观察，不设档,stocks/servers-storage/HPE.md,2026-11-25-Ethan-DELL-HPE-服务器与存储分析.md
+ANT,Anthropic,58,中,67,40,,52-58,40-45,26-30,2%,2026-11-13,不认购，档位上市后生效,stocks/ai-software/ANT.md,2026-11-13-美投-Anthropic招股书更新-增量复核.md
+REGN,Regeneron（再生元）,67,,975,810,,815-845,700-730,600-620,,2026-11-01,仅总表记录，无存档报告,stocks/healthcare/REGN.md,
+IREN,IREN Limited,46,,29,23,,19-21,16-18,,,2026-11-05,已进入第一档但暂不列买入候选,stocks/ai-compute-cloud/IREN.md,2026-11-11-新云组-NBIS_IREN_CRWV_CBRS.md
+NBIS,Nebius Group,50,,125,105,,85-90,70-75,,,2026-11-01,现行结论,stocks/ai-compute-cloud/NBIS.md,2026-11-12-NBIS-框架重跑.md
+KOID,KraneShares 人形机器人与具身智能 ETF,,,28,24,,27-28,22-24,18-19,,2026-11-01,仅总表记录，无存档报告,etfs/thematic-robotics/KOID.md,
+ORBX,Global X Space Tech ETF（太空科技 ETF）,,,35,29,,30-32,24-26,20-22,,2026-11-01,仅总表记录，无存档报告,etfs/thematic-space/ORBX.md,
+SPCX,SpaceX,58,,165-177,33-37,,135,103-120,,,2026-10-27,见报告,stocks/space/SPCX.md,2026-10-27_SPCX_三情景估值_老汤视频.md
+MU,Micron Technology（美光）,68,,1100-1250,450-550,,,,,,2026-10-27,见报告,stocks/ai-semiconductors/MU.md,2026-10-27_NicolasYoung_地缘-Anthropic-HBM_深度分析.md
+NU,Nu Holdings,72,,15.5-16.7,8.5,,11.5-12.5,10.5,9,,2026-10-28,见报告,stocks/fintech/NU.md,2026-10-28_Nick_NU-SOFI_Ace_RKLB_深度分析.md
+SOFI,SoFi Technologies,65,,,,,14.5,12.5,,,2026-10-28,见报告,stocks/fintech/SOFI.md,2026-10-28_Nick_NU-SOFI_Ace_RKLB_深度分析.md
+INTC,Intel（英特尔）,46,,,,,,,,,2026-10-31,见报告,stocks/ai-semiconductors/INTC.md,2026-10-31_Ethan周报_云厂商分化-Intel_深度分析.md
+BRK.B,Berkshire Hathaway（伯克希尔·哈撒韦 B 股）,70,,530,478,,520-532,488-500,455-465,,2026-11-02,见报告,stocks/conglomerate/BRK.B.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
+SPMO,Invesco S&P 500 Momentum ETF,58,,,,,124-128,112-116,104-108,,2026-11-02,见报告,etfs/broad-momentum/SPMO.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
+SNDK,SanDisk（闪迪）,58,,1500,575,,830-900,600-680,420-480,,2026-11-03,见报告,stocks/servers-storage/SNDK.md,2026-11-03-Ethan-SNDK-闪迪财报分析.md
+ORCL,Oracle（甲骨文）,60,,155,115,,105-115,88-98,70-80,,2026-11-11,见报告,stocks/ai-software/ORCL.md,2026-11-11-ORCL-全框架分析.md
+MCD,McDonald's（麦当劳）,62,,270,230,,230-240,205-215,172-182,,2026-11-13,见报告,stocks/consumer/MCD.md,2026-11-13-美投-MCD-全框架分析.md
+LLY,Eli Lilly（礼来）,68,,1040,720,,1040-1120,830-900,620-700,,2026-11-14,见报告,stocks/healthcare/LLY.md,2026-11-14-美投-LLY-全框架分析.md
+MRNA,Moderna,51,,,,,,,,,2026-11-14,见报告,stocks/healthcare/MRNA.md,2026-11-14-美股博士-MRNA-全框架分析.md
+NLR,VanEck Uranium and Nuclear ETF（核能/铀 ETF）,53,,105-115,72-76,,83-87,72-76,60-64,,2026-11-16,见报告,etfs/energy-utilities/NLR.md,2026-11-16-NLR-全框架分析.md
+NEE,NextEra Energy,67,,92,75,,74-78,64-68,54-58,,2026-11-11,见报告,stocks/ai-power-energy/NEE.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
+ETN,Eaton（伊顿）,71,,385,280,,285-300,240-255,195-210,,2026-11-11,见报告,stocks/ai-power-energy/ETN.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
+PWR,Quanta Services,65,,530,390,,390-410,330-350,275-295,,2026-11-11,见报告,stocks/ai-power-energy/PWR.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
+XLU,Utilities Select Sector SPDR ETF（公用事业 ETF）,65,,,,,38-39,34-35,30-31,,2026-11-11,见报告,etfs/energy-utilities/XLU.md,2026-11-11-电力ETF组-XLU_VPU_GRID_NLR_XLE.md
+VPU,Vanguard Utilities ETF,64,,,,,168-172,148-152,132-136,,2026-11-11,见报告,etfs/energy-utilities/VPU.md,2026-11-11-电力ETF组-XLU_VPU_GRID_NLR_XLE.md
+GRID,First Trust Smart Grid Infrastructure ETF（智能电网 ETF）,63,,,,,140-145,125-130,108-112,,2026-11-11,见报告,etfs/energy-utilities/GRID.md,2026-11-11-电力ETF组-XLU_VPU_GRID_NLR_XLE.md
+XLE,Energy Select Sector SPDR ETF（能源 ETF）,58,,,,,52-54,45-47,38-40,,2026-11-11,见报告,etfs/energy-utilities/XLE.md,2026-11-11-电力ETF组-XLU_VPU_GRID_NLR_XLE.md
+FTNT,Fortinet,69,,120,98,,100-108,85-92,68-75,,2026-11-05,见报告,stocks/cybersecurity/FTNT.md,2026-11-05_FTNT_深度分析.md
+NET,Cloudflare,,,,,,,,,,2026-11-05,见报告,stocks/cybersecurity/NET.md,2026-11-05_网络安全急跌快评.md
+PANW,Palo Alto Networks,,,,,,,,,,2026-11-05,见报告,stocks/cybersecurity/PANW.md,2026-11-05_网络安全急跌快评.md
+CRWD,CrowdStrike,,,,,,,,,,2026-11-05,见报告,stocks/cybersecurity/CRWD.md,2026-11-05_网络安全急跌快评.md
+HACK,Amplify Cybersecurity ETF（网络安全 ETF）,,,,,,,,,,2026-11-05,见报告,etfs/cybersecurity/HACK.md,2026-11-05_网络安全急跌快评.md
+CIBR,First Trust NASDAQ Cybersecurity ETF,,,,,,,,,,2026-11-05,见报告,etfs/cybersecurity/CIBR.md,2026-11-05_网络安全急跌快评.md
