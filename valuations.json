@@ -4,17 +4,17 @@
   "company": "NVIDIA（英伟达）",
   "score": "67",
   "confidence": "中低",
-  "base_value": "225",
-  "conservative_value": "165",
-  "bear_value": "105-115",
+  "base_value": "161.10",
+  "conservative_value": "125.81",
+  "bear_value": "97.37",
   "tier1": "150-160",
   "tier2": "128-138",
   "tier3": "102-112",
   "position_cap": "8%",
-  "last_updated": "2026-11-17",
-  "status": "档位暂停，待确认后生效",
+  "last_updated": "2026-12-10",
+  "status": "中国出口专项情景；评分、档位及上限沿用11月索引作历史参考，暂停",
   "company_page": "stocks/ai-semiconductors/NVDA.md",
-  "latest_report": "2026-11-17-Ethan-NVDA-Q3财报-增量复核.md"
+  "latest_report": "2026-12-10-NVDA-中国芯片出口与估值.md"
  },
  {
   "ticker": "GOOGL",

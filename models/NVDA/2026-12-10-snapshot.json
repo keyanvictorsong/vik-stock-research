@@ -1,0 +1,24 @@
+{
+  "consulted_date": "2026-12-10",
+  "quote": {
+    "symbol": "NVDA",
+    "source_url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/quotes/",
+    "venue_and_type": "Cboe BZX real-time estimate",
+    "time_et": "2026-12-10T14:45:03-05:00",
+    "time_pt": "2026-12-10T11:45:03-08:00",
+    "price_usd": 126.19,
+    "previous_regular_close_usd": 132.82,
+    "source_header_excerpt": "Real-time Estimate Cboe BZX 02:45:03 2026-12-10 pm EST",
+    "source_value_excerpt": "126.19 USD",
+    "market_session": "intraday"
+  },
+  "earnings_forecast": {
+    "source_url": "https://stockanalysis.com/stocks/nvda/forecast/",
+    "provider": "S&P Global Market Intelligence via StockAnalysis",
+    "source_last_updated": "2026-12-10",
+    "source_last_checked": "2026-12-10",
+    "source_basis_excerpt": "EPS and Forward PE are based on non-GAAP adjusted numbers.",
+    "fy2027": {"revenue_usd_billion": 423.22, "adjusted_eps_usd": 9.66},
+    "fy2028": {"revenue_usd_billion": 726.53, "adjusted_eps_usd": 16.65}
+  }
+}
