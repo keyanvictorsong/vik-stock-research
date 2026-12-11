@@ -1,5 +1,5 @@
 ticker,company,score,confidence,base_value,conservative_value,bear_value,tier1,tier2,tier3,position_cap,last_updated,status,company_page,latest_report
-NVDA,NVIDIA（英伟达）,67,中低,161.10,125.81,97.37,150-160,128-138,102-112,8%,2026-12-10,中国出口专项情景；评分、档位及上限沿用11月索引作历史参考，暂停,stocks/ai-semiconductors/NVDA.md,2026-12-10-NVDA-中国芯片出口与估值.md
+NVDA,NVIDIA（英伟达）,67,中低,161.10,125.81,97.37,120.25,104.68,,8%,2026-12-10,收盘专项买入参考按两成折价：仅中国高位销售损失约120，全球营收低于共识两成约105；独立情景，评分及上限沿用11月记录,stocks/ai-semiconductors/NVDA.md,2026-12-10-NVDA-收盘估值与买入参考.md
 GOOGL,Alphabet（谷歌）,70,,290-300,,,295,260-275,210-235,,2026-11-02,现行结论,stocks/mega-tech/GOOGL.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
 MSFT,Microsoft（微软）,66,,500-520,,,440-455,380-400,,,2026-11-02,现行结论,stocks/mega-tech/MSFT.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
 META,Meta Platforms,59,,590,480,,500-525,435-460,375-400,,2026-11-14,档位为旧股口径,stocks/mega-tech/META.md,2026-11-14-美投-META-Q3-增量复核.md

@@ -7,14 +7,14 @@
   "base_value": "161.10",
   "conservative_value": "125.81",
   "bear_value": "97.37",
-  "tier1": "150-160",
-  "tier2": "128-138",
-  "tier3": "102-112",
+  "tier1": "120.25",
+  "tier2": "104.68",
+  "tier3": "",
   "position_cap": "8%",
   "last_updated": "2026-12-10",
-  "status": "中国出口专项情景；评分、档位及上限沿用11月索引作历史参考，暂停",
+  "status": "收盘专项买入参考按两成折价：仅中国高位销售损失约120，全球营收低于共识两成约105；独立情景，评分及上限沿用11月记录",
   "company_page": "stocks/ai-semiconductors/NVDA.md",
-  "latest_report": "2026-12-10-NVDA-中国芯片出口与估值.md"
+  "latest_report": "2026-12-10-NVDA-收盘估值与买入参考.md"
  },
  {
   "ticker": "GOOGL",
