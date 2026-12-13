@@ -1,0 +1,534 @@
+{
+  "as_of": "2026-12-11",
+  "close": 268.85,
+  "shares": 12.5,
+  "cash_net": 44.891,
+  "preferred": 19.25,
+  "investments": 225.614,
+  "network": 29,
+  "other_revenue": 1.5,
+  "inputs": {
+    "search": [
+      253,
+      282,
+      308
+    ],
+    "cloud": [
+      144,
+      185,
+      217
+    ],
+    "cloud_margin": [
+      24,
+      32,
+      37
+    ],
+    "youtube": [
+      45,
+      50,
+      55
+    ],
+    "subscriptions": [
+      55,
+      64,
+      72
+    ],
+    "services_margin": [
+      37,
+      41,
+      43
+    ],
+    "central_costs": [
+      54,
+      42,
+      35
+    ],
+    "regulation": [
+      8,
+      2,
+      0
+    ],
+    "asset_credit": [
+      0,
+      50,
+      80
+    ],
+    "multiple": [
+      14,
+      17,
+      20
+    ]
+  },
+  "presets": {
+    "base": {
+      "search": 1,
+      "cloud": 1,
+      "cloud_margin": 1,
+      "youtube": 1,
+      "subscriptions": 1,
+      "services_margin": 1,
+      "central_costs": 1,
+      "regulation": 1,
+      "asset_credit": 1,
+      "multiple": 1
+    },
+    "cash_lag": {
+      "search": 1,
+      "cloud": 1,
+      "cloud_margin": 1,
+      "youtube": 1,
+      "subscriptions": 1,
+      "services_margin": 1,
+      "central_costs": 1,
+      "regulation": 1,
+      "asset_credit": 1,
+      "multiple": 0
+    },
+    "strong_cash_lag": {
+      "search": 2,
+      "cloud": 2,
+      "cloud_margin": 2,
+      "youtube": 1,
+      "subscriptions": 1,
+      "services_margin": 1,
+      "central_costs": 1,
+      "regulation": 1,
+      "asset_credit": 1,
+      "multiple": 0
+    },
+    "ad_pressure": {
+      "search": 0,
+      "cloud": 1,
+      "cloud_margin": 1,
+      "youtube": 1,
+      "subscriptions": 1,
+      "services_margin": 0,
+      "central_costs": 1,
+      "regulation": 1,
+      "asset_credit": 1,
+      "multiple": 0
+    },
+    "weak": {
+      "search": 0,
+      "cloud": 0,
+      "cloud_margin": 0,
+      "youtube": 1,
+      "subscriptions": 1,
+      "services_margin": 1,
+      "central_costs": 1,
+      "regulation": 1,
+      "asset_credit": 1,
+      "multiple": 0
+    },
+    "strong": {
+      "search": 2,
+      "cloud": 2,
+      "cloud_margin": 2,
+      "youtube": 1,
+      "subscriptions": 1,
+      "services_margin": 1,
+      "central_costs": 1,
+      "regulation": 1,
+      "asset_credit": 1,
+      "multiple": 2
+    },
+    "full_downside_stress": {
+      "search": 0,
+      "cloud": 0,
+      "cloud_margin": 0,
+      "youtube": 0,
+      "subscriptions": 0,
+      "services_margin": 0,
+      "central_costs": 0,
+      "regulation": 0,
+      "asset_credit": 0,
+      "multiple": 0
+    },
+    "full_upside_stress": {
+      "search": 2,
+      "cloud": 2,
+      "cloud_margin": 2,
+      "youtube": 2,
+      "subscriptions": 2,
+      "services_margin": 2,
+      "central_costs": 2,
+      "regulation": 2,
+      "asset_credit": 2,
+      "multiple": 2
+    }
+  },
+  "cases": {
+    "base": {
+      "sales": 611.5,
+      "ebit": 189.45,
+      "margin_pct": 30.9812,
+      "assets": 138.448,
+      "fair": 268.7278,
+      "entry_low": 214.9823,
+      "entry_high": 228.4187,
+      "upside_pct": -0.0454
+    },
+    "cash_lag": {
+      "sales": 611.5,
+      "ebit": 189.45,
+      "margin_pct": 30.9812,
+      "assets": 138.448,
+      "fair": 223.2598,
+      "entry_low": 178.6079,
+      "entry_high": 189.7709,
+      "upside_pct": -16.9575
+    },
+    "strong_cash_lag": {
+      "sales": 669.5,
+      "ebit": 221.2,
+      "margin_pct": 33.0396,
+      "assets": 138.448,
+      "fair": 258.8198,
+      "entry_low": 207.0559,
+      "entry_high": 219.9969,
+      "upside_pct": -3.7308
+    },
+    "ad_pressure": {
+      "sales": 582.5,
+      "ebit": 161.72,
+      "margin_pct": 27.7631,
+      "assets": 138.448,
+      "fair": 192.2022,
+      "entry_low": 153.7618,
+      "entry_high": 163.3719,
+      "upside_pct": -28.5095
+    },
+    "weak": {
+      "sales": 541.5,
+      "ebit": 152.92,
+      "margin_pct": 28.2401,
+      "assets": 138.448,
+      "fair": 182.3462,
+      "entry_low": 145.877,
+      "entry_high": 154.9943,
+      "upside_pct": -32.1755
+    },
+    "strong": {
+      "sales": 669.5,
+      "ebit": 221.2,
+      "margin_pct": 33.0396,
+      "assets": 138.448,
+      "fair": 364.9958,
+      "entry_low": 291.9967,
+      "entry_high": 310.2465,
+      "upside_pct": 35.7619
+    },
+    "full_downside_stress": {
+      "sales": 527.5,
+      "ebit": 113.9,
+      "margin_pct": 21.5924,
+      "assets": 25.641,
+      "fair": 129.6193,
+      "entry_low": 103.6954,
+      "entry_high": 110.1764,
+      "upside_pct": -51.7875
+    },
+    "full_upside_stress": {
+      "sales": 682.5,
+      "ebit": 244.81,
+      "margin_pct": 35.8696,
+      "assets": 206.1322,
+      "fair": 408.1866,
+      "entry_low": 326.5493,
+      "entry_high": 346.9586,
+      "upside_pct": 51.8269
+    }
+  },
+  "sensitivities": {
+    "search": [
+      252.5574,
+      268.7278,
+      283.2254
+    ],
+    "cloud": [
+      250.8846,
+      268.7278,
+      282.6542
+    ],
+    "cloud_margin": [
+      248.5998,
+      268.7278,
+      281.3078
+    ],
+    "youtube": [
+      265.9398,
+      268.7278,
+      271.5158
+    ],
+    "subscriptions": [
+      263.7094,
+      268.7278,
+      273.1886
+    ],
+    "services_margin": [
+      245.6078,
+      268.7278,
+      280.2878
+    ],
+    "central_costs": [
+      252.4078,
+      268.7278,
+      278.2478
+    ],
+    "regulation": [
+      260.5678,
+      268.7278,
+      271.4478
+    ],
+    "asset_credit": [
+      259.7033,
+      268.7278,
+      274.1426
+    ],
+    "multiple": [
+      223.2598,
+      268.7278,
+      314.1958
+    ]
+  },
+  "hurdles": {
+    "215": {
+      "ebit_at_17x": 149.9442,
+      "multiple_at_base_profit": 13.455,
+      "eps_at_20x": 10.75,
+      "discount_to_base_pct": 19.9934
+    },
+    "228": {
+      "ebit_at_17x": 159.5031,
+      "multiple_at_base_profit": 14.3128,
+      "eps_at_20x": 11.4,
+      "discount_to_base_pct": 15.1558
+    },
+    "230": {
+      "ebit_at_17x": 160.9736,
+      "multiple_at_base_profit": 14.4447,
+      "eps_at_20x": 11.5,
+      "discount_to_base_pct": 14.4115
+    },
+    "245": {
+      "ebit_at_17x": 172.0031,
+      "multiple_at_base_profit": 15.4344,
+      "eps_at_20x": 12.25,
+      "discount_to_base_pct": 8.8297
+    },
+    "260": {
+      "ebit_at_17x": 183.0325,
+      "multiple_at_base_profit": 16.4241,
+      "eps_at_20x": 13.0,
+      "discount_to_base_pct": 3.2478
+    },
+    "268.85": {
+      "ebit_at_17x": 189.5398,
+      "multiple_at_base_profit": 17.0081,
+      "eps_at_20x": 13.4425,
+      "discount_to_base_pct": -0.0455
+    },
+    "270": {
+      "ebit_at_17x": 190.3854,
+      "multiple_at_base_profit": 17.0839,
+      "eps_at_20x": 13.5,
+      "discount_to_base_pct": -0.4734
+    },
+    "280": {
+      "ebit_at_17x": 197.7384,
+      "multiple_at_base_profit": 17.7437,
+      "eps_at_20x": 14.0,
+      "discount_to_base_pct": -4.1946
+    },
+    "300": {
+      "ebit_at_17x": 212.4442,
+      "multiple_at_base_profit": 19.0634,
+      "eps_at_20x": 15.0,
+      "discount_to_base_pct": -11.6371
+    },
+    "350": {
+      "ebit_at_17x": 249.2089,
+      "multiple_at_base_profit": 22.3624,
+      "eps_at_20x": 17.5,
+      "discount_to_base_pct": -30.2433
+    },
+    "383": {
+      "ebit_at_17x": 273.4736,
+      "multiple_at_base_profit": 24.5397,
+      "eps_at_20x": 19.15,
+      "discount_to_base_pct": -42.5234
+    },
+    "400": {
+      "ebit_at_17x": 285.9736,
+      "multiple_at_base_profit": 25.6614,
+      "eps_at_20x": 20.0,
+      "discount_to_base_pct": -48.8495
+    },
+    "405": {
+      "ebit_at_17x": 289.6501,
+      "multiple_at_base_profit": 25.9913,
+      "eps_at_20x": 20.25,
+      "discount_to_base_pct": -50.7101
+    },
+    "417": {
+      "ebit_at_17x": 298.4736,
+      "multiple_at_base_profit": 26.7831,
+      "eps_at_20x": 20.85,
+      "discount_to_base_pct": -55.1756
+    }
+  },
+  "dcf": {
+    "annual": [
+      {
+        "year": 2027,
+        "sales": 611.5,
+        "ebit": 189.45,
+        "nopat": 153.4545,
+        "net_investment": 269.468,
+        "fcff": -116.0135
+      },
+      {
+        "year": 2028,
+        "sales": 733.8,
+        "ebit": 234.816,
+        "nopat": 190.201,
+        "net_investment": 285.139,
+        "fcff": -94.938
+      },
+      {
+        "year": 2029,
+        "sales": 865.884,
+        "ebit": 285.7417,
+        "nopat": 231.4508,
+        "net_investment": 254.5959,
+        "fcff": -23.1451
+      },
+      {
+        "year": 2030,
+        "sales": 995.7666,
+        "ebit": 328.603,
+        "nopat": 266.1684,
+        "net_investment": 239.5516,
+        "fcff": 26.6168
+      },
+      {
+        "year": 2031,
+        "sales": 1125.2163,
+        "ebit": 371.3214,
+        "nopat": 300.7703,
+        "net_investment": 225.5777,
+        "fcff": 75.1926
+      },
+      {
+        "year": 2032,
+        "sales": 1260.2422,
+        "ebit": 415.8799,
+        "nopat": 336.8627,
+        "net_investment": 202.1176,
+        "fcff": 134.7451
+      },
+      {
+        "year": 2033,
+        "sales": 1398.8689,
+        "ebit": 461.6267,
+        "nopat": 373.9176,
+        "net_investment": 186.9588,
+        "fcff": 186.9588
+      },
+      {
+        "year": 2034,
+        "sales": 1538.7557,
+        "ebit": 507.7894,
+        "nopat": 411.3094,
+        "net_investment": 164.5238,
+        "fcff": 246.7856
+      },
+      {
+        "year": 2035,
+        "sales": 1677.2438,
+        "ebit": 553.4904,
+        "nopat": 448.3273,
+        "net_investment": 161.3978,
+        "fcff": 286.9294
+      },
+      {
+        "year": 2036,
+        "sales": 1811.4233,
+        "ebit": 597.7697,
+        "nopat": 484.1934,
+        "net_investment": 154.9419,
+        "fcff": 329.2515
+      },
+      {
+        "year": 2037,
+        "sales": 1938.2229,
+        "ebit": 639.6136,
+        "nopat": 518.087,
+        "net_investment": 145.0644,
+        "fcff": 373.0226
+      },
+      {
+        "year": 2038,
+        "sales": 2054.5163,
+        "ebit": 677.9904,
+        "nopat": 549.1722,
+        "net_investment": 131.8013,
+        "fcff": 417.3709
+      },
+      {
+        "year": 2039,
+        "sales": 2157.2421,
+        "ebit": 711.8899,
+        "nopat": 576.6308,
+        "net_investment": 115.3262,
+        "fcff": 461.3046
+      },
+      {
+        "year": 2040,
+        "sales": 2243.5317,
+        "ebit": 740.3655,
+        "nopat": 599.696,
+        "net_investment": 95.9514,
+        "fcff": 503.7447
+      }
+    ],
+    "wacc": 0.1,
+    "roic": 0.25,
+    "terminal_g": 0.035,
+    "terminal_pv_share": 0.6994,
+    "fair": 258.4218
+  },
+  "dcf_matrix": {
+    "0.09": {
+      "0.18": 296.4579,
+      "0.25": 326.2436,
+      "0.3": 336.6697
+    },
+    "0.095": {
+      "0.18": 262.2326,
+      "0.25": 289.3059,
+      "0.3": 298.6461
+    },
+    "0.1": {
+      "0.18": 233.6602,
+      "0.25": 258.4218,
+      "0.3": 266.8449
+    },
+    "0.105": {
+      "0.18": 209.511,
+      "0.25": 232.2774,
+      "0.3": 239.9164
+    },
+    "0.11": {
+      "0.18": 188.8843,
+      "0.25": 209.9103,
+      "0.3": 216.8718
+    }
+  },
+  "street_2027_ebit": 218.89,
+  "street_at_17x": 308.7662,
+  "street_implied_multiple": 14.7205,
+  "future_eps_2027q4_to_2028q3": 17.44,
+  "future_at_20x": 348.8,
+  "future_at_24x": 418.56
+}

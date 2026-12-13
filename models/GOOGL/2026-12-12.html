@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谷歌值多少钱？｜GOOGL 估值情景表</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142e39;--muted:#536976;--line:#dce4e5;--sea:#006459;--wash:#e1f4ec}
+body{margin:0;color:var(--ink);background:#f4f6f5;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1072px;margin:auto;padding:32px 24px}
+h1,h2,p{margin:0}h1{font-size:clamp(27px,4vw,39px);letter-spacing:-.04em;line-height:1.25;margin:12px 0 6px}
+header p,.note,small,footer,details{color:var(--muted)}
+.brand,.brand div,.buttons,.kpi,.subhead,footer{display:flex;align-items:center}
+.brand,footer,.subhead{justify-content:space-between}
+.brand{font-size:12px;letter-spacing:.09em;font-weight:650}
+.brand div{gap:10px}.brand i{width:11px;height:11px;display:block;border-radius:50%;background:var(--sea);box-shadow:5px 0 #86d6ba;margin-right:4px}
+a{color:var(--sea);text-underline-offset:3px}
+.buttons{flex-wrap:wrap;gap:7px;margin:19px 0 12px}
+button{font:inherit;font-weight:600;background:#fff;border:1px solid #c6d3d5;color:var(--ink);border-radius:30px;padding:7px 17px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+button:focus-visible,input:focus-visible+span,summary:focus-visible,a:focus-visible{outline:3px solid #2777dc;outline-offset:2px}
+.kpi{position:sticky;top:6px;z-index:3;background:var(--ink);border-radius:15px;color:white;padding:16px 0;box-shadow:0 5px 15px #122e3914}
+.kpi div{padding:0 25px;flex:1;white-space:nowrap}.kpi div:nth-child(3){flex:1.55}
+.kpi div+div{border-left:1px solid #ffffff30}
+.kpi small{display:block;font-size:13px;color:#cee0e4}
+.kpi b{font-size:clamp(23px,3.2vw,32px);letter-spacing:-.035em;line-height:1.3}
+#buy{color:#98efd0}
+.subhead{padding:11px 5px 16px;gap:6px;font-size:14px}
+#mode{font-weight:700;color:var(--sea)}#stats{color:var(--muted)}
+section{background:white;border:1px solid var(--line);border-radius:15px;padding:20px}
+h2{font-size:19px}.note{font-size:14px;margin-top:4px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:13px}
+th{text-align:left}thead th{text-align:center;padding:8px 0;font-size:14px}
+thead th:first-child{text-align:left;width:37%;color:var(--muted)}
+tbody tr{border-top:1px solid var(--line);scroll-margin-top:140px}
+tbody th{font-weight:650;padding:8px 7px 8px 0;line-height:1.4}
+tbody small{display:block;font-size:13px;font-weight:400;margin-top:3px}
+td{padding:5px 4px;text-align:center}
+label{cursor:pointer;display:block;position:relative;scroll-margin-top:150px}
+input{position:absolute;opacity:0;left:50%;top:50%;margin:0;pointer-events:none;scroll-margin-top:165px}
+label span{display:block;position:relative;background:#f3f6f7;border:1px solid transparent;border-radius:8px;padding:6px 0;font-size:13px;color:var(--muted);line-height:1.3}
+label b{display:block;font-size:18px;color:var(--ink)}
+input:checked+span{border-color:var(--sea);color:var(--sea);background:var(--wash)}
+input:checked+span b{color:var(--sea)}
+input:checked+span:before{content:'✓';font-weight:bold;position:absolute;top:4px;left:7px}
+@media(hover:hover){button:hover,label:hover span{border-color:var(--sea)}}
+details{margin:16px 4px;font-size:14px}details p{margin-top:7px}summary{cursor:pointer;color:var(--ink);font-weight:650}
+footer{border-top:1px solid var(--line);padding-top:14px;font-size:13px;gap:8px;flex-wrap:wrap}
+@media(max-width:840px){
+.kpi div{padding:0 12px}.kpi small{font-size:12px}.kpi b{font-size:22px}
+section{padding:14px}main{padding:22px 14px}button{font-size:14px;padding:7px 12px}
+}
+@media(max-width:690px){
+main{padding:19px 11px}.brand{font-size:11px}.brand div{gap:7px}
+header p,.note{font-size:13px}.buttons{margin:14px 0 10px;gap:5px}button{padding:7px 10px;font-size:13px}
+.kpi{border-radius:12px;padding:12px 0;top:3px;display:grid;grid-template-columns:1fr 1.4fr;row-gap:9px}
+.kpi div:nth-child(3){grid-area:1/2}.kpi div:nth-child(2){border-left:none}
+.kpi div{padding:0 10px}.kpi b{font-size:clamp(17px,5vw,22px)}.kpi small{font-size:11px}
+.subhead{flex-wrap:wrap;padding:8px 1px 11px;gap:2px;font-size:12px}
+#stats{width:100%;font-size:11px}section{padding:13px 9px 8px}h2{font-size:17px}
+table,tbody,thead{display:block}thead tr,tbody tr{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+thead th:first-child{display:none}thead th{padding:4px;font-size:13px}
+tbody th{grid-column:1/-1;padding:9px 0 1px;font-size:14px}tbody small{margin:1px 0 0;font-size:12px}
+td{padding:0 0 9px}label b{font-size:16px}label span{font-size:12px;padding:7px 0}
+input:checked+span:before{top:2px;left:3px;font-size:11px}
+tbody tr{scroll-margin-top:155px}
+}
+@media print{body{background:white}main{padding:0}.kpi{position:static;print-color-adjust:exact}button[aria-pressed=false]{display:none}tr,section{break-inside:avoid}section{padding:8px}label span{padding:2px}input:checked+span{print-color-adjust:exact}}
+</style></head>
+<body><main>
+<header><div class="brand"><div><i></i>VIK STOCK RESEARCH</div><span>GOOGL · 2026-12-11</span></div>
+<h1>谷歌值多少钱？</h1>
+<p>云收入翻倍，股东能留下多少钱？先试「偏强」，再点「高增长低倍数」，比较同一份利润在两种回报预期下的价值。</p></header>
+<nav class="buttons" aria-label="切换情景"></nav>
+<div class="kpi" role="status" aria-atomic="true">
+<div><small>组合估值 · 美元/股</small><b id="fair"></b></div>
+<div><small>估值相对收盘价</small><b id="gap"></b></div>
+<div><small>参考买入区间 · 折价 15%–20%</small><b id="buy"></b></div>
+<div><small>12 月 11 日收盘</small><b id="close"></b></div>
+</div>
+<div class="subhead"><span id="mode"></span><span id="stats"></span></div>
+<section>
+<h2>每项选一档，看组合估值怎么变</h2>
+<p class="note" id="guide">用 2027 年预期营业利润估算今天的价值。每格上方是假设（金额单位为亿美元），下方是仅改变这一项、其余九项取中档时的每股估值。多项组合看顶部结果，格内价格不能相加。</p>
+<table aria-label="谷歌十项估值因素" aria-describedby="guide">
+<thead><tr><th scope="col">关键因素与判断依据</th><th scope="col">未达预期</th><th scope="col">部分达成</th><th scope="col">充分达成</th></tr></thead>
+<tbody></tbody></table>
+</section>
+<details open><summary>哪里有分歧，什么价格值得看？</summary>
+<p><b>搜索</b>　助手帮你订机票，可能少点几次广告，也可能让商家更愿意为一次成交付钱。上季付费点击增长 8%，单价上涨 4%。还要看扣掉推理成本后，服务利润率能否守住约 41%。</p>
+<p><b>云业务</b>　上季贡献集团新增收入的 62%，但集团每投入 1 美元资本开支，经营活动只带来 0.82 美元现金。云收入、云利润率和投资回收要分开看。</p>
+<p><b>同一个价，不同的判断</b>　外部交易思路从 230 到 280 美元不等。按我们的基础估值，260 只便宜约 3%，230 便宜约 14%。现金流折现复核约 258 美元，基础情景下我们关注 215–228 美元。若投资回收继续推迟、市场只给 14 倍营业利润，研究区间降至 179–190 美元。</p>
+<p><b>400 美元需要什么？</b>　按今天的 17 倍估值，要有约 2,860 亿美元年营业利润。也有模型把 2027 年 9 月底的基本情景估在 383 美元，往乐观档调三成得到 417 美元。未来价格和今天的买入条件要分开比较。</p>
+</details>
+<details><summary>查看计算公式与固定假设</summary>
+<p>营业利润 =（搜索及其他 + YouTube 广告 + 订阅、平台和设备 + 网络广告 290 亿）× 服务营业利润率 + 云收入 × 云营业利润率 − 共同费用及其他业务亏损 − 额外监管损失。另计 15 亿其他收入，仅影响营收与整体利润率。</p>
+<p>每股价值 =（营业利润 × 估值倍数 + 净现金 448.91 亿 − 优先股 192.50 亿 + 外部投资 2,256.14 亿 × 计入比例）÷ 125 亿股。股权按折扣计入，未将未实现收益再计入营业利润。</p>
+<p>偏弱、偏强同步调节搜索收入、云收入、云利润率与倍数。现金回收慢仅下调倍数。高增长低倍数保留偏强的经营结果，按 14 倍估值。参考买入区间取未舍入估值的 80% 至 85%。</p>
+</details>
+<footer><span>情景测算仅供研究，假设可随财报变化。</span><a href="https://github.com/keyanvictorsong/vik-stock-research/blob/main/reports/2026-12-12-GOOGL.md" target="_blank" rel="noopener">完整报告与数据来源 ↗</a></footer>
+<noscript>请启用 JavaScript 使用本地估值模型。</noscript>
+</main><script>
+const D={"inputs":{"search":[253,282,308],"cloud":[144,185,217],"cloud_margin":[24,32,37],"youtube":[45,50,55],"subscriptions":[55,64,72],"services_margin":[37,41,43],"central_costs":[54,42,35],"regulation":[8,2,0],"asset_credit":[0,50,80],"multiple":[14,17,20]},"cases":{"base":{"sales":611.5,"ebit":189.45,"margin_pct":30.9812,"assets":138.448,"fair":268.7278,"entry_low":214.9823,"entry_high":228.4187,"upside_pct":-0.0454},"cash_lag":{"sales":611.5,"ebit":189.45,"margin_pct":30.9812,"assets":138.448,"fair":223.2598,"entry_low":178.6079,"entry_high":189.7709,"upside_pct":-16.9575},"strong_cash_lag":{"sales":669.5,"ebit":221.2,"margin_pct":33.0396,"assets":138.448,"fair":258.8198,"entry_low":207.0559,"entry_high":219.9969,"upside_pct":-3.7308},"ad_pressure":{"sales":582.5,"ebit":161.72,"margin_pct":27.7631,"assets":138.448,"fair":192.2022,"entry_low":153.7618,"entry_high":163.3719,"upside_pct":-28.5095},"weak":{"sales":541.5,"ebit":152.92,"margin_pct":28.2401,"assets":138.448,"fair":182.3462,"entry_low":145.877,"entry_high":154.9943,"upside_pct":-32.1755},"strong":{"sales":669.5,"ebit":221.2,"margin_pct":33.0396,"assets":138.448,"fair":364.9958,"entry_low":291.9967,"entry_high":310.2465,"upside_pct":35.7619},"full_downside_stress":{"sales":527.5,"ebit":113.9,"margin_pct":21.5924,"assets":25.641,"fair":129.6193,"entry_low":103.6954,"entry_high":110.1764,"upside_pct":-51.7875},"full_upside_stress":{"sales":682.5,"ebit":244.81,"margin_pct":35.8696,"assets":206.1322,"fair":408.1866,"entry_low":326.5493,"entry_high":346.9586,"upside_pct":51.8269}},"presets":{"base":{"search":1,"cloud":1,"cloud_margin":1,"youtube":1,"subscriptions":1,"services_margin":1,"central_costs":1,"regulation":1,"asset_credit":1,"multiple":1},"cash_lag":{"search":1,"cloud":1,"cloud_margin":1,"youtube":1,"subscriptions":1,"services_margin":1,"central_costs":1,"regulation":1,"asset_credit":1,"multiple":0},"strong_cash_lag":{"search":2,"cloud":2,"cloud_margin":2,"youtube":1,"subscriptions":1,"services_margin":1,"central_costs":1,"regulation":1,"asset_credit":1,"multiple":0},"ad_pressure":{"search":0,"cloud":1,"cloud_margin":1,"youtube":1,"subscriptions":1,"services_margin":0,"central_costs":1,"regulation":1,"asset_credit":1,"multiple":0},"weak":{"search":0,"cloud":0,"cloud_margin":0,"youtube":1,"subscriptions":1,"services_margin":1,"central_costs":1,"regulation":1,"asset_credit":1,"multiple":0},"strong":{"search":2,"cloud":2,"cloud_margin":2,"youtube":1,"subscriptions":1,"services_margin":1,"central_costs":1,"regulation":1,"asset_credit":1,"multiple":2},"full_downside_stress":{"search":0,"cloud":0,"cloud_margin":0,"youtube":0,"subscriptions":0,"services_margin":0,"central_costs":0,"regulation":0,"asset_credit":0,"multiple":0},"full_upside_stress":{"search":2,"cloud":2,"cloud_margin":2,"youtube":2,"subscriptions":2,"services_margin":2,"central_costs":2,"regulation":2,"asset_credit":2,"multiple":2}},"close":268.85,"network":29,"other_revenue":1.5,"shares":12.5,"cash_net":44.891,"preferred":19.25,"investments":225.614,"sensitivities":{"search":[252.5574,268.7278,283.2254],"cloud":[250.8846,268.7278,282.6542],"cloud_margin":[248.5998,268.7278,281.3078],"youtube":[265.9398,268.7278,271.5158],"subscriptions":[263.7094,268.7278,273.1886],"services_margin":[245.6078,268.7278,280.2878],"central_costs":[252.4078,268.7278,278.2478],"regulation":[260.5678,268.7278,271.4478],"asset_credit":[259.7033,268.7278,274.1426],"multiple":[223.2598,268.7278,314.1958]}};
+const rows={
+ search:['搜索及其他收入','AI 回答能否带来更多高价值广告点击？'],
+ cloud:['谷歌云收入','企业订单能否随算力交付转为收入？'],
+ cloud_margin:['云业务营业利润率','自研芯片和利用率提升能否抵消折旧？','%'],
+ youtube:['YouTube 广告收入','电视大屏和短视频能否吸引更多广告预算？'],
+ subscriptions:['订阅、平台和设备收入','付费会员、应用商店和硬件能否持续增长？'],
+ services_margin:['谷歌服务营业利润率','搜索、视频等业务能否消化 AI 推理成本？','%'],
+ central_costs:['共同费用及其他业务亏损','集团研发等未分摊费用和新业务亏损，越低越好。'],
+ regulation:['监管带来的额外年度损失','仅扣除尚未反映在收入和利润率中的损失。'],
+ asset_credit:['外部投资计入比例','考虑变现难度与估值波动，计入一半即打五折。','%'],
+ multiple:['企业价值 / 营业利润','资本开支回收越慢，市场可能给的倍数越低。','×']
+};
+const names={base:'基础',weak:'偏弱',strong:'偏强',cash_lag:'现金回收慢',strong_cash_lag:'高增长低倍数'};
+const keys=Object.keys(rows), $=id=>document.getElementById(id),usd=x=>'$'+x.toFixed(2),num=x=>x.toLocaleString('zh-CN',{maximumFractionDigits:2});
+const state={...D.presets.base};
+const nav=document.querySelector('nav'),body=document.querySelector('tbody');
+for(const [id,name] of Object.entries(names)){
+ const b=document.createElement('button');b.textContent=name;b.dataset.preset=id;
+ b.onclick=()=>{Object.assign(state,D.presets[id]);update()};nav.append(b);
+}
+for(const k of keys){
+ const [title,help,unit]=rows[k],tr=document.createElement('tr');
+ tr.innerHTML='<th scope="row">'+title+'<small>'+help+'</small></th>';
+ D.inputs[k].forEach((v,i)=>{
+  const cell=tr.insertCell(),p=usd(D.sensitivities[k][i]),s=unit?v+unit:num(v*10)+' 亿';
+  const desc=title+'，'+['未达预期','部分达成','充分达成'][i]+'，'+s+'，单项估值 '+p;
+  cell.innerHTML='<label><input type="radio" name="'+k+'" value="'+i+'" aria-label="'+desc+'"><span>'+s+'<b>'+p+'</b></span></label>';
+  cell.querySelector('input').onchange=()=>{state[k]=i;update()};
+ });body.append(tr);
+}
+function value(s){
+ const v=Object.fromEntries(keys.map(k=>[k,D.inputs[k][s[k]]]));
+ const services=v.search+v.youtube+v.subscriptions+D.network;
+ const sales=services+v.cloud+D.other_revenue;
+ const ebit=services*v.services_margin/100+v.cloud*v.cloud_margin/100-v.central_costs-v.regulation;
+ const assets=D.cash_net-D.preferred+D.investments*v.asset_credit/100;
+ const fair=(ebit*v.multiple+assets)/D.shares;
+ return {sales,ebit,assets,fair,entry_low:fair*.8,entry_high:fair*.85,upside_pct:100*(fair/D.close-1),margin_pct:100*ebit/sales};
+}
+function update(){
+ const r=value(state), id=Object.keys(names).find(n=>keys.every(k=>state[k]===D.presets[n][k]));
+ for(const b of nav.children)b.setAttribute('aria-pressed',b.dataset.preset===id);
+ for(const input of body.querySelectorAll('input'))input.checked=state[input.name]===Number(input.value);
+ $('fair').textContent=usd(r.fair);$('close').textContent=usd(D.close);
+ $('gap').textContent=(r.upside_pct>0?'+':'')+r.upside_pct.toFixed(2)+'%';
+ $('buy').textContent=usd(r.entry_low)+'–'+usd(r.entry_high);
+ $('mode').textContent=(names[id]||'自定义')+'情景 · '+D.inputs.multiple[state.multiple]+' 倍';
+ $('stats').textContent='2027E 营收 '+num(r.sales*10)+' 亿 · 营业利润 '+num(r.ebit*10)+' 亿 · 利润率 '+r.margin_pct.toFixed(1)+'%';
+}
+for(const [id,c] of Object.entries(D.cases)){
+ const r=value(D.presets[id]);
+ for(const k in c)if(Math.abs(c[k]-r[k])>.000051)throw Error(id+' '+k);
+}
+update();
+</script></body></html>

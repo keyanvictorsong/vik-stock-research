@@ -1,6 +1,6 @@
 ticker,company,score,confidence,base_value,conservative_value,bear_value,tier1,tier2,tier3,position_cap,last_updated,status,company_page,latest_report
 NVDA,NVIDIA（英伟达）,67,中低,161.10,125.81,97.37,120.25,104.68,,8%,2026-12-10,收盘专项买入参考按两成折价：仅中国高位销售损失约120，全球营收低于共识两成约105；独立情景，评分及上限沿用11月记录,stocks/ai-semiconductors/NVDA.md,2026-12-10-NVDA-收盘估值与买入参考.md
-GOOGL,Alphabet（谷歌）,70,,290-300,,,295,260-275,210-235,,2026-11-02,现行结论,stocks/mega-tech/GOOGL.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
+GOOGL,Alphabet（谷歌）,68,中,268.73,223.26,182.35,215-228,179-190,,,2026-12-12,12月11日收盘268.85，合理，观察。基础情景关注215–228，现金回收慢且只给14倍则改看179–190，两档互斥,stocks/mega-tech/GOOGL.md,2026-12-12-GOOGL.md
 MSFT,Microsoft（微软）,66,,500-520,,,440-455,380-400,,,2026-11-02,现行结论,stocks/mega-tech/MSFT.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
 META,Meta Platforms,59,,590,480,,500-525,435-460,375-400,,2026-11-14,档位为旧股口径,stocks/mega-tech/META.md,2026-11-14-美投-META-Q3-增量复核.md
 AMZN,Amazon（亚马逊）,73,中高,275,220,,240-250,210-220,182-192,,2026-11-14,现行结论,stocks/mega-tech/AMZN.md,2026-11-14-美投-AMZN-Q3-增量复核.md
