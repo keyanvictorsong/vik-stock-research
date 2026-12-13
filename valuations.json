@@ -865,5 +865,22 @@
   "status": "见报告",
   "company_page": "etfs/cybersecurity/CIBR.md",
   "latest_report": "2026-11-05_网络安全急跌快评.md"
+ },
+ {
+  "ticker": "CAT",
+  "company": "Caterpillar（卡特彼勒）",
+  "score": "65",
+  "confidence": "中",
+  "base_value": "490.05",
+  "conservative_value": "397.45",
+  "bear_value": "228.59",
+  "tier1": "392.04",
+  "tier2": "317.96",
+  "tier3": "278.22",
+  "position_cap": "",
+  "last_updated": "2026-12-12",
+  "status": "12月11日收盘530，略贵。按下一年17倍估，观察交付、利润率与预收。三档为复核价",
+  "company_page": "stocks/industrials/CAT.md",
+  "latest_report": "2026-12-12-CAT.md"
  }
 ]

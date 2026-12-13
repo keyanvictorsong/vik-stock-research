@@ -20,6 +20,7 @@
 - [服务器与存储](stocks/servers-storage/README.md)：DELL、HPE、SNDK
 - [AI 与企业软件](stocks/ai-software/README.md)：ANT、ORCL
 - [消费餐饮](stocks/consumer/README.md)：MCD
+- [工程机械与工业动力](stocks/industrials/README.md)：CAT
 - [多元控股](stocks/conglomerate/README.md)：BRK.B
 
 ### ETF（[etfs/](etfs/README.md)）

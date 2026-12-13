@@ -1,0 +1,230 @@
+{
+  "as_of": "2026-12-11 16:00 America/New_York",
+  "units": "USD million, million shares, USD/share, decimal rates",
+  "close": 530.0,
+  "change_since_2026_06_30": -0.5023006855103767,
+  "2026e": {
+    "power": 13000,
+    "other": 66000
+  },
+  "fwd_pe_by_year_2021_to_2025": [
+    17.95,
+    15.83,
+    14.51,
+    17.06,
+    27.73
+  ],
+  "median_forward_pe": 17.06,
+  "q3_power_share": 0.165409534861232,
+  "ttm_adjusted_margin": 0.15560670155452405,
+  "ttm_adjusted_margin_less_tariff_recoveries": 0.15045838530081135,
+  "cf_fy25_9m25_9m26": {
+    "MP&E FCF": [
+      9484,
+      5801,
+      9525
+    ],
+    "receivables": [
+      -503,
+      89,
+      -1146
+    ],
+    "inventory": [
+      -1473,
+      -2012,
+      -4114
+    ],
+    "payables": [
+      1217,
+      1051,
+      1635
+    ],
+    "accrued_expenses": [
+      486,
+      161,
+      412
+    ],
+    "accrued_comp": [
+      185,
+      -284,
+      101
+    ],
+    "advances": [
+      1933,
+      1649,
+      4002
+    ],
+    "other_assets": [
+      -48,
+      -219,
+      -317
+    ],
+    "other_liabilities": [
+      -442,
+      -475,
+      -33
+    ]
+  },
+  "cf_ttm": {
+    "MP&E FCF": 13208,
+    "receivables": -1738,
+    "inventory": -3575,
+    "payables": 1801,
+    "accrued_expenses": 737,
+    "accrued_comp": 570,
+    "advances": 4286,
+    "other_assets": -146,
+    "other_liabilities": 0
+  },
+  "normalized_fcf0": 11273,
+  "dcf_shares": 460.9,
+  "scenarios": {
+    "stress": {
+      "power_growth": -0.1,
+      "other_growth": -0.1,
+      "adjusted_net_margin": 0.115,
+      "diluted_shares": 465,
+      "forward_pe": 13,
+      "fcf0": 8922,
+      "cash_growth": 0.02,
+      "cost_of_equity": 0.11,
+      "terminal_growth": 0.02,
+      "revenue": 71100.0,
+      "adjusted_eps": 17.583870967741934,
+      "value_pe": 228.59032258064514,
+      "gap_to_close": -0.5686975045648205,
+      "cash_check": {
+        "per_share": 219.38815361249723,
+        "terminal_weight": 0.6552182189430003,
+        "last_explicit_flow": 9850.6089261504,
+        "pv_explicit": 34862.95457335957,
+        "pv_terminal": 66253.0454266404
+      }
+    },
+    "conservative": {
+      "power_growth": 0.1,
+      "other_growth": 0.02,
+      "adjusted_net_margin": 0.14,
+      "diluted_shares": 460,
+      "forward_pe": 16,
+      "fcf0": 10500,
+      "cash_growth": 0.05,
+      "cost_of_equity": 0.1,
+      "terminal_growth": 0.025,
+      "revenue": 81620.0,
+      "adjusted_eps": 24.840869565217393,
+      "value_pe": 397.4539130434783,
+      "gap_to_close": -0.25008695652173907,
+      "cash_check": {
+        "per_share": 346.01817400405724,
+        "terminal_weight": 0.7130653816374679,
+        "last_explicit_flow": 13400.956406250001,
+        "pv_explicit": 45760.268777436955,
+        "pv_terminal": 113719.50762103304
+      }
+    },
+    "base": {
+      "power_growth": 0.25,
+      "other_growth": 0.05,
+      "adjusted_net_margin": 0.155,
+      "diluted_shares": 460,
+      "forward_pe": 17,
+      "fcf0": 11273,
+      "cash_growth": 0.08,
+      "cost_of_equity": 0.095,
+      "terminal_growth": 0.03,
+      "revenue": 85550.0,
+      "adjusted_eps": 28.826630434782608,
+      "value_pe": 490.0527173913043,
+      "gap_to_close": -0.07537223133716164,
+      "cash_check": {
+        "per_share": 479.1053674140136,
+        "terminal_weight": 0.7550466972675707,
+        "last_explicit_flow": 16563.735409766403,
+        "pv_explicit": 54090.50596614684,
+        "pv_terminal": 166729.157874972
+      }
+    },
+    "upside": {
+      "power_growth": 0.4,
+      "other_growth": 0.09,
+      "adjusted_net_margin": 0.17,
+      "diluted_shares": 455,
+      "forward_pe": 20,
+      "fcf0": 12434,
+      "cash_growth": 0.105,
+      "cost_of_equity": 0.09,
+      "terminal_growth": 0.0325,
+      "revenue": 90140.0,
+      "adjusted_eps": 33.67868131868132,
+      "value_pe": 673.5736263736264,
+      "gap_to_close": 0.2708936346672197,
+      "cash_check": {
+        "per_share": 659.2471731808046,
+        "terminal_weight": 0.7867866724707686,
+        "last_explicit_flow": 20484.353087705727,
+        "pv_explicit": 64784.234645846955,
+        "pv_terminal": 239062.78747318586
+      }
+    }
+  },
+  "base_pe_range": [
+    461.2260869565217,
+    518.8793478260869
+  ],
+  "watch_levels": [
+    392.0421739130435,
+    317.96313043478267,
+    278.2177391304348
+  ],
+  "deep_value_60_70pct": [
+    238.47234782608695,
+    278.2177391304348
+  ],
+  "implied_at_close": {
+    "eps_at_base_pe": 31.176470588235293,
+    "margin_at_base_pe": 0.16763502595661292,
+    "sales_at_base_pe": 92523.71916508538,
+    "multiple_at_base": 18.385777040402708,
+    "cash_cagr_5y": 0.1044098154135763,
+    "cash_cagr_for_550": 0.11346675378054305,
+    "consensus_2027_at_base_pe": 546.55
+  },
+  "sensitivity_value_per_share": {
+    "margin_plus_1pp": 31.616304347826087,
+    "power_growth_minus_10pp": -7.446739130434783,
+    "other_growth_minus_5pp": -18.90326086956522,
+    "pe_plus_one": 28.826630434782608,
+    "no_other_growth": 471.1494565217391
+  },
+  "dcf_matrix_3pct_terminal": {
+    "0.085": {
+      "0.05": 499.73646302294986,
+      "0.08": 568.1999553813913,
+      "0.11": 644.3137184052105
+    },
+    "0.095": {
+      "0.05": 422.2362714683493,
+      "0.08": 479.1053674140136,
+      "0.11": 542.2712643845853
+    },
+    "0.105": {
+      "0.05": 365.42180002439164,
+      "0.08": 413.8213643829827,
+      "0.11": 467.53112912698435
+    }
+  },
+  "dcf_same_rates_vary_fcf0": {
+    "8922": 379.1872694107895,
+    "11273": 479.1053674140136,
+    "12434": 528.4481627273882,
+    "13208": 561.3433596029711
+  },
+  "illustration_only_15_then_10pct_our_inputs": {
+    "per_share": 807.0100573053007,
+    "terminal_weight": 0.6277535185655756,
+    "last_explicit_flow": 36516.751370329956,
+    "pv_explicit": 138457.4269733647,
+    "pv_terminal": 233493.50843864836
+  }
+}

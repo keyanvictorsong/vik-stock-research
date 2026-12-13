@@ -6,6 +6,7 @@
 - [AI 电力与能源](ai-power-energy/README.md)：CEG, ETN, GEV, NEE, PWR, VRT, VST
 - [AI 半导体与网络](ai-semiconductors/README.md)：AMD, ANET, AVGO, INTC, MU, NVDA
 - [AI 与企业软件](ai-software/README.md)：ANT, ORCL
+- [工程机械与工业动力](industrials/README.md)：CAT
 - [多元控股](conglomerate/README.md)：BRK.B
 - [消费餐饮](consumer/README.md)：MCD
 - [网络安全](cybersecurity/README.md)：CHKP, CRWD, FTNT, NET, PANW
