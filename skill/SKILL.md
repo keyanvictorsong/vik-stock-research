@@ -1,4 +1,17 @@
+---
+name: vik-value
+description: Research a stock using primary evidence, multiple valuation methods and explicit downside cases, or reproduce a dated estimate from this archive.
+---
+
 # 深度价值 + 多周期投资分析
+
+## 使用范围
+
+先读同目录下的 [完整框架](references/framework.md)。仓库内的 Claude Code 用户可以直接用 `/vik-value` 加问题，其他助手可从本文件开始。默认在对话中交付，不修改仓库。
+
+**历史复算**。仅当用户指定重算一部分时，按指定日期的文件、原公式和用户指定的假设计算，给出数据路径、日期、算式和与原值的差异。只回答所问的部分，注明没有重新核实当前行情，不补造当时未知的数据。不要把专项复算当作完整评级。
+
+**公司研究**。以下规则用于完整分析。需要查证最新信息时使用当前助手可用的联网检索或用户提供的一手文件。缺少来源时说明哪些结论无法形成。不要安装额外的连接器，也不需要券商或个人账户资料。
 
 ## 触发与输入
 
@@ -47,15 +60,3 @@
 - End with the final output template from the framework, including price discipline, confirmation needed, and falsification conditions.
 
 - Present the work in Chinese when the user writes in Chinese and keep ticker symbols, filing names, and source labels in their original form.
-
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
-## Websites
-
-- [SEC EDGAR](https://www.sec.gov/edgar/search/) for filings such as 10-K, 10-Q, 8-K, DEF 14A, Form 4, and 13F. Carry the exact company name and CIK or ticker into the search and verify the filing date and period.
-
-- [FRED](https://fred.stlouisfed.org/) for rates, inflation, credit spreads, and liquidity series used in the big cycle section. Verify the series name and its latest observation date.
