@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|---|---|
 | CBRS | Cerebras Systems | 53 | 98 | 72 | 68-72 / 58-62 / 45-50 | 2026-11-11 | [CBRS 档案](CBRS.md) |
 | CRWV | CoreWeave | 39 | — | — | — | 2026-11-11 | [CRWV 档案](CRWV.md) |
-| IREN | IREN Limited | 46 | 29 | 23 | 19-21 / 16-18 | 2026-11-05 | [IREN 档案](IREN.md) |
-| NBIS | Nebius Group | 50 | 125 | 105 | 85-90 / 70-75 | 2026-11-01 | [NBIS 档案](NBIS.md) |
+| IREN | IREN Limited | 48 | 29 | 23 | 19-21 / 16-18 | 2026-11-11 | [IREN 档案](IREN.md) |
+| NBIS | Nebius Group | 52 | 140 | 92 | 76-84 / 58-64 / 44-50 | 2026-11-12 | [NBIS 档案](NBIS.md) |
 
 原始分析报告见仓库根目录 `reports/`（按日期存档）。

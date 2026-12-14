@@ -10,7 +10,7 @@ CRWV,CoreWeave,39,,,,,,,,,2026-11-11,回避，无买入价,stocks/ai-compute-clo
 VRT,Vertiv,67,,185,130,,140-150,115-125,90-100,,2026-11-04,现行结论,stocks/ai-power-energy/VRT.md,2026-11-04-卓野-AI电力股暴跌-多股分析.md
 CEG,Constellation Energy,70,中高,260,200,,190-200,160-170,130-140,,2026-11-09,现行结论,stocks/ai-power-energy/CEG.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
 VST,Vistra,66,,140-145,105,,100-108,85-92,70-78,,2026-11-04,现行结论,stocks/ai-power-energy/VST.md,2026-11-04-卓野-AI电力股暴跌-多股分析.md
-GEV,GE Vernova,65,,840,575,,640-690,540-580,430-470,,2026-11-04,现行结论,stocks/ai-power-energy/GEV.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
+GEV,GE Vernova,65,中,840,575,,640-690,540-580,430-470,,2026-11-11,订单质量改善，基础价值上修至约 840 美元，保守价值与三档不变,stocks/ai-power-energy/GEV.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
 AVGO,Broadcom（博通）,76,中,360,215,,255-270,210-225,150-165,10%,2026-11-05,第一档财报前触发只加半量,stocks/ai-semiconductors/AVGO.md,2026-11-05_AVGO_深度分析.md
 CHKP,Check Point Software,70,中,175,120,,140-150,125-135,110-120,2-4%,2026-11-05,现行结论,stocks/cybersecurity/CHKP.md,2026-11-05_CHKP_深度分析.md
 ANET,Arista Networks,67,中,175,130,,158-166,128-136,95-105,4%,2026-11-25,现行结论,stocks/ai-semiconductors/ANET.md,2026-11-25-ANET-第一档触发增量重跑.md
@@ -20,8 +20,8 @@ DELL,Dell Technologies（戴尔）,58,中,270,215,,195-215,155-170,115-130,2%,20
 HPE,Hewlett Packard Enterprise,54,,,,,,,,,2026-11-25,观察，不设档,stocks/servers-storage/HPE.md,2026-11-25-Ethan-DELL-HPE-服务器与存储分析.md
 ANT,Anthropic,58,中,67,40,,52-58,40-45,26-30,2%,2026-11-13,不认购，档位上市后生效,stocks/ai-software/ANT.md,2026-11-13-美投-Anthropic招股书更新-增量复核.md
 REGN,Regeneron（再生元）,67,,975,810,,815-845,700-730,600-620,,2026-11-01,仅总表记录，无存档报告,stocks/healthcare/REGN.md,
-IREN,IREN Limited,46,,29,23,,19-21,16-18,,,2026-11-05,已进入第一档但暂不列买入候选,stocks/ai-compute-cloud/IREN.md,2026-11-11-新云组-NBIS_IREN_CRWV_CBRS.md
-NBIS,Nebius Group,50,,125,105,,85-90,70-75,,,2026-11-01,现行结论,stocks/ai-compute-cloud/NBIS.md,2026-11-12-NBIS-框架重跑.md
+IREN,IREN Limited,48,中,29,23,,19-21,16-18,,,2026-11-11,当时已进入第一档，经营与融资条件尚未完全确认，暂不列买入候选,stocks/ai-compute-cloud/IREN.md,2026-11-11-新云组-NBIS_IREN_CRWV_CBRS.md
+NBIS,Nebius Group,52,中,140,92,45,76-84,58-64,44-50,1.5-2%,2026-11-12,财报后复核仍观察，第一档需先确认 ARR 或全年营收达标,stocks/ai-compute-cloud/NBIS.md,2026-11-12-NBIS-框架重跑.md
 KOID,KraneShares 人形机器人与具身智能 ETF,,,28,24,,27-28,22-24,18-19,,2026-11-01,仅总表记录，无存档报告,etfs/thematic-robotics/KOID.md,
 ORBX,Global X Space Tech ETF（太空科技 ETF）,,,35,29,,30-32,24-26,20-22,,2026-11-01,仅总表记录，无存档报告,etfs/thematic-space/ORBX.md,
 SPCX,SpaceX,58,,165-177,33-37,,135,103-120,,,2026-10-27,见报告,stocks/space/SPCX.md,2026-10-27_SPCX_三情景估值_老汤视频.md
