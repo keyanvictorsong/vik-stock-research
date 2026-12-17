@@ -1,0 +1,96 @@
+{
+  "GRID": {
+    "close_USD": 149.76,
+    "price_change_since_last_report_ex_distributions_pct": -6.04,
+    "expense_at_static_10000_USD": 56.0,
+    "holdings_as_of": "2026-12-14",
+    "exposures_per_10000_USD": {
+      "PWR": 908.0,
+      "JCI": 878.0,
+      "ABB Ltd": 750.0,
+      "ETN": 739.0,
+      "Schneider Electric": 662.0
+    },
+    "repricing_14_16_22x_USD": [
+      113.58,
+      129.8,
+      178.48
+    ],
+    "margin_10pct_at_16x_USD": 116.82,
+    "margin_10pct_if_forecast_cut_10pct_at_16x_USD": 105.14,
+    "necessary_forecast_increase_pct_at_16x": 15.38,
+    "mark_to_16x_pct": -13.33,
+    "mark_to_review_pct": -21.99
+  },
+  "XLU": {
+    "close_USD": 41.89,
+    "price_change_since_last_report_ex_distributions_pct": -4.21,
+    "expense_at_static_10000_USD": 8.0,
+    "holdings_as_of": "2026-12-14",
+    "exposures_per_10000_USD": {
+      "NEE": 1276.0,
+      "SO": 810.0,
+      "DUK": 752.0,
+      "CEG": 592.0,
+      "AEP": 509.0
+    },
+    "annual_dist_USD": 1.21195,
+    "historical_dist_yield_pct": 2.89,
+    "review_yield_pct": 3.1,
+    "review_price_USD": 39.1,
+    "review_price_if_dist_lower_10pct_USD": 35.19,
+    "percent_to_review": -6.67,
+    "price_at_15_17_19x": [
+      36.94,
+      41.87,
+      46.79
+    ]
+  },
+  "VPU": {
+    "close_USD": 180.77,
+    "price_change_since_last_report_ex_distributions_pct": -4.39,
+    "expense_at_static_10000_USD": 9.0,
+    "holdings_as_of": "2026-10-31",
+    "exposures_per_10000_USD": {
+      "NEE": 1151.0,
+      "SO": 697.0,
+      "DUK": 655.0,
+      "CEG": 541.0,
+      "AEP": 467.0
+    },
+    "annual_dist_USD": 5.1991,
+    "historical_dist_yield_pct": 2.88,
+    "review_yield_pct": 3.05,
+    "review_price_USD": 170.46,
+    "review_price_if_dist_lower_10pct_USD": 153.42,
+    "percent_to_review": -5.7,
+    "price_at_15_17_19x": [
+      160.16,
+      181.52,
+      202.87
+    ]
+  },
+  "NLR": {
+    "close_USD": 78.83,
+    "price_change_since_last_report_ex_distributions_pct": -7.49,
+    "expense_at_static_10000_USD": 52.0,
+    "holdings_as_of": "2026-11-30",
+    "exposures_per_10000_USD": {
+      "PEG": 1072.0,
+      "CEG": 972.0,
+      "Fortum": 822.0,
+      "CCJ": 779.0
+    }
+  },
+  "XLE": {
+    "close_USD": 56.96,
+    "price_change_since_last_report_ex_distributions_pct": -8.44,
+    "expense_at_static_10000_USD": 8.0,
+    "holdings_as_of": "2026-12-14",
+    "exposures_per_10000_USD": {
+      "ExxonMobil": 2364.0,
+      "Chevron": 1842.0
+    },
+    "PE_if_earnings_cut_30pct": 14.5
+  }
+}

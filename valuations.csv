@@ -36,14 +36,14 @@ ORCL,Oracle（甲骨文）,60,,155,115,,105-115,88-98,70-80,,2026-11-11,见报�
 MCD,McDonald's（麦当劳）,62,,270,230,,230-240,205-215,172-182,,2026-11-13,见报告,stocks/consumer/MCD.md,2026-11-13-美投-MCD-全框架分析.md
 LLY,Eli Lilly（礼来）,68,,1040,720,,1040-1120,830-900,620-700,,2026-11-14,见报告,stocks/healthcare/LLY.md,2026-11-14-美投-LLY-全框架分析.md
 MRNA,Moderna,51,,,,,,,,,2026-11-14,见报告,stocks/healthcare/MRNA.md,2026-11-14-美股博士-MRNA-全框架分析.md
-NLR,VanEck Uranium and Nuclear ETF（核能/铀 ETF）,53,,105-115,72-76,,83-87,72-76,60-64,,2026-11-16,见报告,etfs/energy-utilities/NLR.md,2026-11-16-NLR-全框架分析.md
+NLR,VanEck Uranium and Nuclear ETF（核能/铀 ETF）,53,,105-115,72-76,,83-87,72-76,60-64,,2026-12-15,78.83 美元，已低于上次第一观察区。需另查铀长约和核电项目融资，未重估完整商品周期，旧价格区间只供回顾。表中评分和所有估值、档位沿用 2026-11-16。,etfs/energy-utilities/NLR.md,2026-12-15-power-etfs.md
 NEE,NextEra Energy,67,,92,75,,74-78,64-68,54-58,,2026-11-11,见报告,stocks/ai-power-energy/NEE.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
 ETN,Eaton（伊顿）,71,,385,280,,285-300,240-255,195-210,,2026-11-11,见报告,stocks/ai-power-energy/ETN.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
 PWR,Quanta Services,65,,530,390,,390-410,330-350,275-295,,2026-11-11,见报告,stocks/ai-power-energy/PWR.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
-XLU,Utilities Select Sector SPDR ETF（公用事业 ETF）,65,,,,,38-39,34-35,30-31,,2026-11-11,见报告,etfs/energy-utilities/XLU.md,2026-11-11-电力ETF组-XLU_VPU_GRID_NLR_XLE.md
-VPU,Vanguard Utilities ETF,64,,,,,168-172,148-152,132-136,,2026-11-11,见报告,etfs/energy-utilities/VPU.md,2026-11-11-电力ETF组-XLU_VPU_GRID_NLR_XLE.md
-GRID,First Trust Smart Grid Infrastructure ETF（智能电网 ETF）,63,,,,,140-145,125-130,108-112,,2026-11-11,见报告,etfs/energy-utilities/GRID.md,2026-11-11-电力ETF组-XLU_VPU_GRID_NLR_XLE.md
-XLE,Energy Select Sector SPDR ETF（能源 ETF）,58,,,,,52-54,45-47,38-40,,2026-11-11,见报告,etfs/energy-utilities/XLE.md,2026-11-11-电力ETF组-XLU_VPU_GRID_NLR_XLE.md
+XLU,Utilities Select Sector SPDR ETF（公用事业 ETF）,65,,41.87,,,39.10,,,,2026-12-15,41.89 美元，按 17 倍预期盈利估算大致合理。分派维持 1.21195 美元，要求 3.10% 时约 39.10 再研究。评分沿用 2026-11-11。,etfs/energy-utilities/XLU.md,2026-12-15-power-etfs.md
+VPU,Vanguard Utilities ETF,64,,181.52,,,170.46,,,,2026-12-15,180.77 美元，按 17 倍预期盈利估算大致合理。按当时分派和 3.05% 计算约 170.46 再研究。12 月 16 日除息后的复算见专题。评分沿用 2026-11-11。,etfs/energy-utilities/VPU.md,2026-12-15-power-etfs.md
+GRID,First Trust Smart Grid Infrastructure ETF（智能电网 ETF）,63,,129.80,,,116.82,,,,2026-12-15,149.76 美元，按 16 倍预期盈利估算偏贵。基准 129.80，再打九折至 116.82 复核订单与现金流。评分沿用 2026-11-11。,etfs/energy-utilities/GRID.md,2026-12-15-power-etfs.md
+XLE,Energy Select Sector SPDR ETF（能源 ETF）,58,,,,,52-54,45-47,38-40,,2026-12-15,56.96 美元，油气盈利若下修三成，价格不变时预期市盈率由 10.15 升至 14.50 倍。未重估完整商品周期，旧价格区间只供回顾。表中评分和所有估值、档位沿用 2026-11-11。,etfs/energy-utilities/XLE.md,2026-12-15-power-etfs.md
 FTNT,Fortinet,69,,120,98,,100-108,85-92,68-75,,2026-11-05,见报告,stocks/cybersecurity/FTNT.md,2026-11-05_FTNT_深度分析.md
 NET,Cloudflare,,,,,,,,,,2026-11-05,见报告,stocks/cybersecurity/NET.md,2026-11-05_网络安全急跌快评.md
 PANW,Palo Alto Networks,,,,,,,,,,2026-11-05,见报告,stocks/cybersecurity/PANW.md,2026-11-05_网络安全急跌快评.md

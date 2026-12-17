@@ -89,7 +89,7 @@ cd vik-stock-research
 
 - [主题 · 机器人](etfs/thematic-robotics/README.md)：KOID
 - [主题 · 航天](etfs/thematic-space/README.md)：ORBX
-- [能源 · 核电 · 公用事业](etfs/energy-utilities/README.md)：XLU、VPU、GRID、XLE、NLR
+- [能源 · 核电 · 公用事业](etfs/energy-utilities/README.md)：XLU、VPU、GRID、XLE、NLR · [机房通电，五只 ETF 怎么选？](reports/2026-12-15-power-etfs.md)
 - [网络安全 ETF](etfs/cybersecurity/README.md)：HACK、CIBR
 - [宽基与动量](etfs/broad-momentum/README.md)：SPMO
 
