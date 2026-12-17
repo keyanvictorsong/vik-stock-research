@@ -1,5 +1,24 @@
 # 网络安全股怎么选？从一家连锁店的两张账单算起
 
+## 收盘更新 · 2026 年 12 月 17 日
+
+下表为美东 16:00 正常交易时段收盘，每股美元。正文保留同日盘中研究，视频采用本表。独立估值及观察区间不变，距上沿的跌幅只衡量价差。
+
+| 代码 | 原盘中快照 | 正式收盘 | 当天涨跌 | 独立基准值 | 独立观察价 | 距上沿仍需跌 | 倒推五年收入年增速 | 价格核查 |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| CHKP | 166.37 | 166.93 | +1.05% | 149.39 | 120–134 | 19.7% | 6.3% | [Stock Analysis](https://stockanalysis.com/stocks/chkp/history/) · [Yahoo](https://finance.yahoo.com/quote/CHKP/history/) |
+| FTNT | 178.75 | 179.48 | +3.07% | 111.14 | 89–100 | 44.3% | 24.5% | [Stock Analysis](https://stockanalysis.com/stocks/ftnt/history/) · [Yahoo](https://finance.yahoo.com/quote/FTNT/history/) |
+| PANW | 462.37 | 465.99 | +2.35% | 181.99 | 127–146 | 68.7% | 41.8% | [Stock Analysis](https://stockanalysis.com/stocks/panw/history/) · [Yahoo](https://finance.yahoo.com/quote/PANW/history/) |
+| CRWD | 241.38 | 241.10 | +2.54% | 91.51 | 64–73 | 69.7% | 49.3% | [Stock Analysis](https://stockanalysis.com/stocks/crwd/history/) · [Yahoo](https://finance.yahoo.com/quote/CRWD/history/) |
+| ZS | 269.33 | 268.91 | +2.58% | 173.23 | 121–139 | 48.3% | 27.5% | [Stock Analysis](https://stockanalysis.com/stocks/zs/history/) · [Yahoo](https://finance.yahoo.com/quote/ZS/history/) |
+| NET | 362.05 | 366.05 | +5.03% | 141.67 | 99–113 | 69.1% | 57.0% | [Stock Analysis](https://stockanalysis.com/stocks/net/history/) · [Yahoo](https://finance.yahoo.com/quote/NET/history/) |
+
+[当日 Form 425](https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm)仍列明换股须获股东和监管批准等条件。按 1.135 股计算，241.10 × 1.135 = 273.65 美元，比 ZS 收盘 268.91 高 1.76%。若交割前 CRWD 跌一成，换得的股票约值 246.28，相对买价亏 8.41%。未计费用和汇率风险，合并后估值情景见第 03 节。
+
+[PANW 当日宣布拟收购 Clutch Security](https://www.paloaltonetworks.com/blog/ai-security/prisma-airs-clutch-security/)，尚未计入新增业绩。未见需要改动六家基础模型的已兑现增量。估值脚本保留日内输入，运行时一起打印收盘估算。
+
+## 盘中研究原文
+
 2026 年 12 月 17 日 · 美国上市普通股 · 每股美元 · 基本面研究，重点看 Fortinet，另列五家公司。报告使用当日美东盘中最后成交价，可能有延迟。下表的买入区间是满足经营条件后才考虑的研究价，所有数据均按现有拆股口径。
 
 **最愿意跟踪 Fortinet，离研究价最近的是 Check Point。六家目前都没有达到要求。** 新店开张先买设备，明年设备还能用，哪家公司能接着收钱？Fortinet 上季度约七成毛利来自服务，服务收入指引却被下调。Check Point 的订阅增长被设备和维护下滑抵消。二者股价回落时，应该先找续费证据。

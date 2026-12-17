@@ -49,3 +49,8 @@ if __name__ == '__main__':
  proforma = (C*data['CRWD']['base']['fair']+Z*data['ZS']['base']['fair'])/(C+Z*1.135)
  for s, x in [('CRWD', proforma), ('ZS', proforma*1.135)]:
   print('pro forma', s, round(x, 2), [math.floor(x*p+.5) for p in (.7,.8)])
+
+ closing={'CHKP': 166.93, 'FTNT': 179.48, 'PANW': 465.99, 'CRWD': 241.1, 'ZS': 268.91, 'NET': 366.05}
+ print('2026-12-17 Close')
+ for s, v in run({s: {'live': price} for s, price in closing.items()}).items():
+  print(s, closing[s], 'gap_pct', round(100*(1-v['band'][1]/closing[s]),1), 'growth_pct',round(v['evg'],1))
