@@ -4,17 +4,17 @@
   "company": "NVIDIA（英伟达）",
   "score": "67",
   "confidence": "中低",
-  "base_value": "161.10",
+  "base_value": "160.80",
   "conservative_value": "125.81",
   "bear_value": "97.37",
-  "tier1": "120.25",
-  "tier2": "104.68",
+  "tier1": "120.00",
+  "tier2": "104.46",
   "tier3": "",
   "position_cap": "8%",
-  "last_updated": "2026-12-10",
-  "status": "收盘专项买入参考按两成折价：仅中国高位销售损失约120，全球营收低于共识两成约105；独立情景，评分及上限沿用11月记录",
+  "last_updated": "2026-12-16",
+  "status": "收盘123.28。按两成折价，中国高位销量损失约120，全球营收低于预测两成约104。情景独立，评分及上限沿用11月记录。",
   "company_page": "stocks/ai-semiconductors/NVDA.md",
-  "latest_report": "2026-12-10-NVDA-收盘估值与买入参考.md"
+  "latest_report": "2026-12-16-oracle-nvidia.md"
  },
  {
   "ticker": "GOOGL",
@@ -28,10 +28,10 @@
   "tier2": "179-190",
   "tier3": "",
   "position_cap": "",
-  "last_updated": "2026-12-12",
-  "status": "12月11日收盘268.85，合理，观察。基础情景关注215–228，现金回收慢且只给14倍则改看179–190，两档互斥",
+  "last_updated": "2026-12-16",
+  "status": "收盘266.00，2027年预期17.26倍。仅比较云平台，评分及价位沿用12月12日模型。",
   "company_page": "stocks/mega-tech/GOOGL.md",
-  "latest_report": "2026-12-12-GOOGL.md"
+  "latest_report": "2026-12-16-oracle-nvidia.md"
  },
  {
   "ticker": "MSFT",
@@ -45,10 +45,10 @@
   "tier2": "380-400",
   "tier3": "",
   "position_cap": "",
-  "last_updated": "2026-11-02",
-  "status": "现行结论",
+  "last_updated": "2026-12-16",
+  "status": "收盘422.29，2027日历年预期约19.05倍。仅比较云平台，评分及价位沿用11月2日模型。",
   "company_page": "stocks/mega-tech/MSFT.md",
-  "latest_report": "2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md"
+  "latest_report": "2026-12-16-oracle-nvidia.md"
  },
  {
   "ticker": "META",
@@ -79,10 +79,10 @@
   "tier2": "210-220",
   "tier3": "182-192",
   "position_cap": "",
-  "last_updated": "2026-11-14",
-  "status": "现行结论",
+  "last_updated": "2026-12-16",
+  "status": "收盘250.29，2027年预期22.90倍。仅比较云平台，评分及价位沿用11月14日模型。",
   "company_page": "stocks/mega-tech/AMZN.md",
-  "latest_report": "2026-11-14-美投-AMZN-Q3-增量复核.md"
+  "latest_report": "2026-12-16-oracle-nvidia.md"
  },
  {
   "ticker": "HOOD",
@@ -130,10 +130,10 @@
   "tier2": "",
   "tier3": "",
   "position_cap": "",
-  "last_updated": "2026-11-11",
-  "status": "回避，无买入价",
+  "last_updated": "2026-12-16",
+  "status": "收盘47.16。融资进展抵消部分风险，仅复核信用。评分沿用11月11日总表，未给估值。",
   "company_page": "stocks/ai-compute-cloud/CRWV.md",
-  "latest_report": "2026-11-11-CRWV-营收夸大核查.md"
+  "latest_report": "2026-12-16-oracle-nvidia.md"
  },
  {
   "ticker": "VRT",
@@ -563,19 +563,19 @@
  {
   "ticker": "ORCL",
   "company": "Oracle（甲骨文）",
-  "score": "60",
-  "confidence": "",
-  "base_value": "155",
-  "conservative_value": "115",
-  "bear_value": "",
-  "tier1": "105-115",
-  "tier2": "88-98",
-  "tier3": "70-80",
+  "score": "61",
+  "confidence": "中低",
+  "base_value": "138.91",
+  "conservative_value": "110.64",
+  "bear_value": "44.48",
+  "tier1": "88.51",
+  "tier2": "",
+  "tier3": "",
   "position_cap": "",
-  "last_updated": "2026-11-11",
-  "status": "见报告",
+  "last_updated": "2026-12-16",
+  "status": "观察。收盘112.42，原首档要求订单余额环比不降，条件落空。现金估值打八折约89，仍需回款确认。",
   "company_page": "stocks/ai-software/ORCL.md",
-  "latest_report": "2026-11-11-ORCL-全框架分析.md"
+  "latest_report": "2026-12-16-oracle-nvidia.md"
  },
  {
   "ticker": "MCD",

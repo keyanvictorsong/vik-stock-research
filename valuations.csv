@@ -1,12 +1,12 @@
 ticker,company,score,confidence,base_value,conservative_value,bear_value,tier1,tier2,tier3,position_cap,last_updated,status,company_page,latest_report
-NVDA,NVIDIA（英伟达）,67,中低,161.10,125.81,97.37,120.25,104.68,,8%,2026-12-10,收盘专项买入参考按两成折价：仅中国高位销售损失约120，全球营收低于共识两成约105；独立情景，评分及上限沿用11月记录,stocks/ai-semiconductors/NVDA.md,2026-12-10-NVDA-收盘估值与买入参考.md
-GOOGL,Alphabet（谷歌）,68,中,268.73,223.26,182.35,215-228,179-190,,,2026-12-12,12月11日收盘268.85，合理，观察。基础情景关注215–228，现金回收慢且只给14倍则改看179–190，两档互斥,stocks/mega-tech/GOOGL.md,2026-12-12-GOOGL.md
-MSFT,Microsoft（微软）,66,,500-520,,,440-455,380-400,,,2026-11-02,现行结论,stocks/mega-tech/MSFT.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
+NVDA,NVIDIA（英伟达）,67,中低,160.80,125.81,97.37,120.00,104.46,,8%,2026-12-16,收盘123.28。按两成折价，中国高位销量损失约120，全球营收低于预测两成约104。情景独立，评分及上限沿用11月记录。,stocks/ai-semiconductors/NVDA.md,2026-12-16-oracle-nvidia.md
+GOOGL,Alphabet（谷歌）,68,中,268.73,223.26,182.35,215-228,179-190,,,2026-12-16,收盘266.00，2027年预期17.26倍。仅比较云平台，评分及价位沿用12月12日模型。,stocks/mega-tech/GOOGL.md,2026-12-16-oracle-nvidia.md
+MSFT,Microsoft（微软）,66,,500-520,,,440-455,380-400,,,2026-12-16,收盘422.29，2027日历年预期约19.05倍。仅比较云平台，评分及价位沿用11月2日模型。,stocks/mega-tech/MSFT.md,2026-12-16-oracle-nvidia.md
 META,Meta Platforms,59,,590,480,,500-525,435-460,375-400,,2026-11-14,档位为旧股口径,stocks/mega-tech/META.md,2026-11-14-美投-META-Q3-增量复核.md
-AMZN,Amazon（亚马逊）,73,中高,275,220,,240-250,210-220,182-192,,2026-11-14,现行结论,stocks/mega-tech/AMZN.md,2026-11-14-美投-AMZN-Q3-增量复核.md
+AMZN,Amazon（亚马逊）,73,中高,275,220,,240-250,210-220,182-192,,2026-12-16,收盘250.29，2027年预期22.90倍。仅比较云平台，评分及价位沿用11月14日模型。,stocks/mega-tech/AMZN.md,2026-12-16-oracle-nvidia.md
 HOOD,Robinhood,57,,66,,,46.20,39.60,39.60,,2026-11-04,长期专项；观察区54-66；档位为价格上限口径,stocks/fintech/HOOD.md,2026-11-04-Ethan-HOOD-财报复核.md
 CBRS,Cerebras Systems,53,低,98,72,,68-72,58-62,45-50,,2026-11-11,11-12财报确认通过,stocks/ai-compute-cloud/CBRS.md,2026-11-11-新云组-NBIS_IREN_CRWV_CBRS.md
-CRWV,CoreWeave,39,,,,,,,,,2026-11-11,回避，无买入价,stocks/ai-compute-cloud/CRWV.md,2026-11-11-CRWV-营收夸大核查.md
+CRWV,CoreWeave,39,,,,,,,,,2026-12-16,收盘47.16。融资进展抵消部分风险，仅复核信用。评分沿用11月11日总表，未给估值。,stocks/ai-compute-cloud/CRWV.md,2026-12-16-oracle-nvidia.md
 VRT,Vertiv,67,,185,130,,140-150,115-125,90-100,,2026-11-04,现行结论,stocks/ai-power-energy/VRT.md,2026-11-04-卓野-AI电力股暴跌-多股分析.md
 CEG,Constellation Energy,70,中高,260,200,,190-200,160-170,130-140,,2026-11-09,现行结论,stocks/ai-power-energy/CEG.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
 VST,Vistra,66,,140-145,105,,100-108,85-92,70-78,,2026-11-04,现行结论,stocks/ai-power-energy/VST.md,2026-11-04-卓野-AI电力股暴跌-多股分析.md
@@ -32,7 +32,7 @@ INTC,Intel（英特尔）,46,,,,,,,,,2026-10-31,见报告,stocks/ai-semiconducto
 BRK.B,Berkshire Hathaway（伯克希尔·哈撒韦 B 股）,70,,530,478,,520-532,488-500,455-465,,2026-11-02,见报告,stocks/conglomerate/BRK.B.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
 SPMO,Invesco S&P 500 Momentum ETF,58,,,,,124-128,112-116,104-108,,2026-11-02,见报告,etfs/broad-momentum/SPMO.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
 SNDK,SanDisk（闪迪）,58,,1500,575,,830-900,600-680,420-480,,2026-11-03,见报告,stocks/servers-storage/SNDK.md,2026-11-03-Ethan-SNDK-闪迪财报分析.md
-ORCL,Oracle（甲骨文）,60,,155,115,,105-115,88-98,70-80,,2026-11-11,见报告,stocks/ai-software/ORCL.md,2026-11-11-ORCL-全框架分析.md
+ORCL,Oracle（甲骨文）,61,中低,138.91,110.64,44.48,88.51,,,,2026-12-16,观察。收盘112.42，原首档要求订单余额环比不降，条件落空。现金估值打八折约89，仍需回款确认。,stocks/ai-software/ORCL.md,2026-12-16-oracle-nvidia.md
 MCD,McDonald's（麦当劳）,62,,270,230,,230-240,205-215,172-182,,2026-11-13,见报告,stocks/consumer/MCD.md,2026-11-13-美投-MCD-全框架分析.md
 LLY,Eli Lilly（礼来）,68,,1040,720,,1040-1120,830-900,620-700,,2026-11-14,见报告,stocks/healthcare/LLY.md,2026-11-14-美投-LLY-全框架分析.md
 MRNA,Moderna,51,,,,,,,,,2026-11-14,见报告,stocks/healthcare/MRNA.md,2026-11-14-美股博士-MRNA-全框架分析.md

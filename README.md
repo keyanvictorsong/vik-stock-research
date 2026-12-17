@@ -24,16 +24,16 @@ https://github.com/keyanvictorsong/vik-stock-research
 
 ## 第一次来，拿英伟达试一下
 
-**只看结果，直接在网页上点。** [总表](valuations.csv) → 搜 `NVDA` → 看 `last_updated` → [英伟达公司页](stocks/ai-semiconductors/NVDA.md) → [2026 年 12 月 10 日收盘专题](reports/2026-12-10-NVDA-收盘估值与买入参考.md)。表里也有只跟踪、还没有完整估值的标的。更新日指这条研究记录的日期，具体行情时间、评分沿用情况和假设以当期报告为准。空白表示该项未给出。
+**只看结果，直接在网页上点。** [总表](valuations.csv) → 搜 `NVDA` → 看 `last_updated` → [英伟达公司页](stocks/ai-semiconductors/NVDA.md) → [2026 年 12 月 16 日甲骨文与英伟达专题](reports/2026-12-16-oracle-nvidia.md)。表里也有只跟踪、还没有完整估值的标的。更新日指这条研究记录的日期，具体行情时间、评分沿用情况和假设以当期报告为准。空白表示该项未给出。
 
-**先改一个数。** [当时的快照](models/NVDA/2026-12-10-snapshot.json)里，英伟达 2028 财年预期调整后每股盈利为 16.65 美元。假设盈利不变，市场愿意为每一美元盈利付多少钱？
+**先改一个数。** 以[12 月 10 日的旧报告](reports/2026-12-10-NVDA-收盘估值与买入参考.md)举例。[当时的快照](models/NVDA/2026-12-10-snapshot.json)里，英伟达 2028 财年预期调整后每股盈利为 16.65 美元。假设盈利不变，市场愿意为每一美元盈利付多少钱？
 
 | 假设的市盈率 | 每股盈利 × 倍数 | 模型值（美元/股） |
 |---:|---:|---:|
 | 12 倍 | 16.65 × 12 | 199.80 |
 | 10 倍 | 16.65 × 10 | 166.50 |
 
-两种情景相差 **33.30 美元/股**。这里沿用同一份历史预测，未扣减额外收入损失。总表的基础值另含中国工作站显卡销售损失假设，详见[当日压力测试](reports/2026-12-10-NVDA-中国芯片出口与估值.md)。这些数值都不能当作实时股价或下单信号。
+两种情景相差 **33.30 美元/股**。这里沿用同一份历史预测，未扣减额外收入损失。12 月 10 日的基础值另含中国工作站显卡销售损失假设，详见[当日压力测试](reports/2026-12-10-NVDA-中国芯片出口与估值.md)。这些数值都不能当作实时股价或下单信号。
 
 ### 下载和更新
 
@@ -80,7 +80,7 @@ cd vik-stock-research
 - [医疗健康](stocks/healthcare/README.md)：REGN、LLY、MRNA
 - [航天太空](stocks/space/README.md)：RKLB、SPCX
 - [服务器与存储](stocks/servers-storage/README.md)：DELL、HPE、SNDK
-- [AI 与企业软件](stocks/ai-software/README.md)：ANT、ORCL
+- [AI 与企业软件](stocks/ai-software/README.md)：ANT、ORCL · [甲骨文财报与英伟达估值](reports/2026-12-16-oracle-nvidia.md)
 - [消费餐饮](stocks/consumer/README.md)：MCD
 - [工程机械与工业动力](stocks/industrials/README.md)：CAT
 - [多元控股](stocks/conglomerate/README.md)：BRK.B
