@@ -12,7 +12,7 @@ CEG,Constellation Energy,70,中高,260,200,,190-200,160-170,130-140,,2026-11-09,
 VST,Vistra,66,,140-145,105,,100-108,85-92,70-78,,2026-11-04,现行结论,stocks/ai-power-energy/VST.md,2026-11-04-卓野-AI电力股暴跌-多股分析.md
 GEV,GE Vernova,65,中,840,575,,640-690,540-580,430-470,,2026-11-11,订单质量改善，基础价值上修至约 840 美元，保守价值与三档不变,stocks/ai-power-energy/GEV.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
 AVGO,Broadcom（博通）,76,中,360,215,,255-270,210-225,150-165,10%,2026-11-05,第一档财报前触发只加半量,stocks/ai-semiconductors/AVGO.md,2026-11-05_AVGO_深度分析.md
-CHKP,Check Point Software,70,中,175,120,,140-150,125-135,110-120,2-4%,2026-11-05,现行结论,stocks/cybersecurity/CHKP.md,2026-11-05_CHKP_深度分析.md
+CHKP,Check Point Software,70,中,149.39,126.51,86.86,120-134,,,,2026-12-17,166.37 美元（盘中）。等收入止跌、订阅增长及产品降幅收窄，旧三档和上限暂停。,stocks/cybersecurity/CHKP.md,2026-12-17-cybersecurity.md
 ANET,Arista Networks,67,中,175,130,,158-166,128-136,95-105,4%,2026-11-25,现行结论,stocks/ai-semiconductors/ANET.md,2026-11-25-ANET-第一档触发增量重跑.md
 AMD,Advanced Micro Devices,63,中,480,270,,390-410,295-315,205-225,3%,2026-11-26,现行结论,stocks/ai-semiconductors/AMD.md,2026-11-26-AMD-第一档触发增量重跑.md
 RKLB,Rocket Lab,51,中,19,12,,20-23,13-15,8-10,1.5-2%,2026-11-21,现行结论,stocks/space/RKLB.md,2026-11-21-健博-RKLB-全框架分析.md
@@ -44,10 +44,11 @@ XLU,Utilities Select Sector SPDR ETF（公用事业 ETF）,65,,41.87,,,39.10,,,,
 VPU,Vanguard Utilities ETF,64,,181.52,,,170.46,,,,2026-12-15,180.77 美元，按 17 倍预期盈利估算大致合理。按当时分派和 3.05% 计算约 170.46 再研究。12 月 16 日除息后的复算见专题。评分沿用 2026-11-11。,etfs/energy-utilities/VPU.md,2026-12-15-power-etfs.md
 GRID,First Trust Smart Grid Infrastructure ETF（智能电网 ETF）,63,,129.80,,,116.82,,,,2026-12-15,149.76 美元，按 16 倍预期盈利估算偏贵。基准 129.80，再打九折至 116.82 复核订单与现金流。评分沿用 2026-11-11。,etfs/energy-utilities/GRID.md,2026-12-15-power-etfs.md
 XLE,Energy Select Sector SPDR ETF（能源 ETF）,58,,,,,52-54,45-47,38-40,,2026-12-15,56.96 美元，油气盈利若下修三成，价格不变时预期市盈率由 10.15 升至 14.50 倍。未重估完整商品周期，旧价格区间只供回顾。表中评分和所有估值、档位沿用 2026-11-11。,etfs/energy-utilities/XLE.md,2026-12-15-power-etfs.md
-FTNT,Fortinet,69,,120,98,,100-108,85-92,68-75,,2026-11-05,见报告,stocks/cybersecurity/FTNT.md,2026-11-05_FTNT_深度分析.md
-NET,Cloudflare,,,,,,,,,,2026-11-05,见报告,stocks/cybersecurity/NET.md,2026-11-05_网络安全急跌快评.md
-PANW,Palo Alto Networks,,,,,,,,,,2026-11-05,见报告,stocks/cybersecurity/PANW.md,2026-11-05_网络安全急跌快评.md
-CRWD,CrowdStrike,,,,,,,,,,2026-11-05,见报告,stocks/cybersecurity/CRWD.md,2026-11-05_网络安全急跌快评.md
+FTNT,Fortinet,71,中,111.14,93.41,62.46,89-100,,,,2026-12-17,178.75 美元（盘中）。等 FY27 增长和服务激活确认，旧三档暂停。,stocks/cybersecurity/FTNT.md,2026-12-17-cybersecurity.md
+NET,Cloudflare,57,低,141.67,110.15,29.23,99-113,,,,2026-12-17,362.05 美元（盘中）。先核实新合同验收、资金投入与后续回款。,stocks/cybersecurity/NET.md,2026-12-17-cybersecurity.md
+PANW,Palo Alto Networks,64,中低,181.99,149.05,82.08,127-146,,,,2026-12-17,462.37 美元（盘中）。剔除并表范围变化看增长，新增收购后按股数复算。,stocks/cybersecurity/PANW.md,2026-12-17-cybersecurity.md
+CRWD,CrowdStrike,63,低,91.51,74.27,26.41,64-73,,,,2026-12-17,241.38 美元（盘中）。独立经营参考。若按原比例完成收购，无协同情景 70–81。,stocks/cybersecurity/CRWD.md,2026-12-17-cybersecurity.md
+ZS,Zscaler,60,低,173.23,135.53,56.61,121-139,,,,2026-12-17,269.33 美元（盘中）。仅作独立情景，若交易终止须等新指引。按原比例换股且无协同约 80–91，没有保底。,stocks/cybersecurity/ZS.md,2026-12-17-cybersecurity.md
 HACK,Amplify Cybersecurity ETF（网络安全 ETF）,,,,,,,,,,2026-11-05,见报告,etfs/cybersecurity/HACK.md,2026-11-05_网络安全急跌快评.md
 CIBR,First Trust NASDAQ Cybersecurity ETF,,,,,,,,,,2026-11-05,见报告,etfs/cybersecurity/CIBR.md,2026-11-05_网络安全急跌快评.md
 CAT,Caterpillar（卡特彼勒）,65,中,490.05,397.45,228.59,392.04,317.96,278.22,,2026-12-12,12月11日收盘530，略贵。按下一年17倍估，观察交付、利润率与预收。三档为复核价,stocks/industrials/CAT.md,2026-12-12-CAT.md
