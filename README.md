@@ -69,6 +69,8 @@ cd vik-stock-research
 
 ## 分类导航
 
+[公司介绍](introductions/README.md) 从顾客为什么付钱讲起。第一篇带你去便利店，看看 [Fortinet 的两张账单](introductions/FTNT.md)。
+
 ### 个股（[stocks/](stocks/README.md)）
 
 - [大型科技与互联网](stocks/mega-tech/README.md)：GOOGL、MSFT、META、AMZN
