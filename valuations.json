@@ -478,19 +478,19 @@
  {
   "ticker": "SOFI",
   "company": "SoFi Technologies",
-  "score": "65",
-  "confidence": "",
-  "base_value": "",
+  "score": "62",
+  "confidence": "中",
+  "base_value": "15-19",
   "conservative_value": "",
-  "bear_value": "",
-  "tier1": "14.5",
-  "tier2": "12.5",
+  "bear_value": "8-10",
+  "tier1": "13.00",
+  "tier2": "10.50",
   "tier3": "",
   "position_cap": "",
-  "last_updated": "2026-10-28",
-  "status": "见报告",
+  "last_updated": "2026-12-20",
+  "status": "合理偏便宜。收盘13.13（12/18），2027年每股盈利0.90对应14.6倍。首档13需核销率不恶化，二档10.5需业务不变差、加息方向明朗。",
   "company_page": "stocks/fintech/SOFI.md",
-  "latest_report": "2026-10-28_Nick_NU-SOFI_Ace_RKLB_深度分析.md"
+  "latest_report": "2026-12-20-oracle-sofi.md"
  },
  {
   "ticker": "INTC",
@@ -563,19 +563,19 @@
  {
   "ticker": "ORCL",
   "company": "Oracle（甲骨文）",
-  "score": "61",
+  "score": "59",
   "confidence": "中低",
   "base_value": "138.91",
   "conservative_value": "110.64",
   "bear_value": "44.48",
   "tier1": "88.51",
-  "tier2": "",
+  "tier2": "74.86",
   "tier3": "",
   "position_cap": "",
-  "last_updated": "2026-12-16",
-  "status": "观察。收盘112.42，原首档要求订单余额环比不降，条件落空。现金估值打八折约89，仍需回款确认。",
+  "last_updated": "2026-12-20",
+  "status": "价格合理，不便宜。收盘120.46（12/18），在现金法约111与盈利法约139之间。首档约89需下一份财报现金流出收窄，二档约75需转正时间表不推迟、OpenAI照常付款。",
   "company_page": "stocks/ai-software/ORCL.md",
-  "latest_report": "2026-12-16-oracle-nvidia.md"
+  "latest_report": "2026-12-20-oracle-sofi.md"
  },
  {
   "ticker": "MCD",

@@ -78,11 +78,11 @@ cd vik-stock-research
 - [AI 算力与新云](stocks/ai-compute-cloud/README.md)：CBRS、NBIS、IREN、CRWV
 - [AI 电力与能源](stocks/ai-power-energy/README.md)：CEG、VST、GEV、VRT、NEE、ETN、PWR
 - [网络安全](stocks/cybersecurity/README.md)：CHKP、FTNT、PANW、CRWD、NET、ZS · [六家公司估值与换股情景](reports/2026-12-17-cybersecurity.md)
-- [金融科技](stocks/fintech/README.md)：HOOD、SOFI、NU
+- [金融科技](stocks/fintech/README.md)：HOOD、SOFI、NU · [SoFi 与甲骨文 12 月 18 日收盘复核](reports/2026-12-20-oracle-sofi.md)
 - [医疗健康](stocks/healthcare/README.md)：REGN、LLY、MRNA
 - [航天太空](stocks/space/README.md)：RKLB、SPCX
 - [服务器与存储](stocks/servers-storage/README.md)：DELL、HPE、SNDK
-- [AI 与企业软件](stocks/ai-software/README.md)：ANT、ORCL · [甲骨文财报与英伟达估值](reports/2026-12-16-oracle-nvidia.md)
+- [AI 与企业软件](stocks/ai-software/README.md)：ANT、ORCL · [甲骨文财报与英伟达估值](reports/2026-12-16-oracle-nvidia.md) · [甲骨文与 SoFi 12 月 18 日收盘复核](reports/2026-12-20-oracle-sofi.md)
 - [消费餐饮](stocks/consumer/README.md)：MCD
 - [工程机械与工业动力](stocks/industrials/README.md)：CAT
 - [多元控股](stocks/conglomerate/README.md)：BRK.B

@@ -27,12 +27,12 @@ ORBX,Global X Space Tech ETF（太空科技 ETF）,,,35,29,,30-32,24-26,20-22,,2
 SPCX,SpaceX,58,,165-177,33-37,,135,103-120,,,2026-10-27,见报告,stocks/space/SPCX.md,2026-10-27_SPCX_三情景估值_老汤视频.md
 MU,Micron Technology（美光）,68,,1100-1250,450-550,,,,,,2026-10-27,见报告,stocks/ai-semiconductors/MU.md,2026-10-27_NicolasYoung_地缘-Anthropic-HBM_深度分析.md
 NU,Nu Holdings,72,,15.5-16.7,8.5,,11.5-12.5,10.5,9,,2026-10-28,见报告,stocks/fintech/NU.md,2026-10-28_Nick_NU-SOFI_Ace_RKLB_深度分析.md
-SOFI,SoFi Technologies,65,,,,,14.5,12.5,,,2026-10-28,见报告,stocks/fintech/SOFI.md,2026-10-28_Nick_NU-SOFI_Ace_RKLB_深度分析.md
+SOFI,SoFi Technologies,62,中,15-19,,8-10,13.00,10.50,,,2026-12-20,合理偏便宜。收盘13.13（12/18），2027年每股盈利0.90对应14.6倍。首档13需核销率不恶化，二档10.5需业务不变差、加息方向明朗。,stocks/fintech/SOFI.md,2026-12-20-oracle-sofi.md
 INTC,Intel（英特尔）,46,,,,,,,,,2026-10-31,见报告,stocks/ai-semiconductors/INTC.md,2026-10-31_Ethan周报_云厂商分化-Intel_深度分析.md
 BRK.B,Berkshire Hathaway（伯克希尔·哈撒韦 B 股）,70,,530,478,,520-532,488-500,455-465,,2026-11-02,见报告,stocks/conglomerate/BRK.B.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
 SPMO,Invesco S&P 500 Momentum ETF,58,,,,,124-128,112-116,104-108,,2026-11-02,见报告,etfs/broad-momentum/SPMO.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
 SNDK,SanDisk（闪迪）,58,,1500,575,,830-900,600-680,420-480,,2026-11-03,见报告,stocks/servers-storage/SNDK.md,2026-11-03-Ethan-SNDK-闪迪财报分析.md
-ORCL,Oracle（甲骨文）,61,中低,138.91,110.64,44.48,88.51,,,,2026-12-16,观察。收盘112.42，原首档要求订单余额环比不降，条件落空。现金估值打八折约89，仍需回款确认。,stocks/ai-software/ORCL.md,2026-12-16-oracle-nvidia.md
+ORCL,Oracle（甲骨文）,59,中低,138.91,110.64,44.48,88.51,74.86,,,2026-12-20,价格合理，不便宜。收盘120.46（12/18），在现金法约111与盈利法约139之间。首档约89需下一份财报现金流出收窄，二档约75需转正时间表不推迟、OpenAI照常付款。,stocks/ai-software/ORCL.md,2026-12-20-oracle-sofi.md
 MCD,McDonald's（麦当劳）,62,,270,230,,230-240,205-215,172-182,,2026-11-13,见报告,stocks/consumer/MCD.md,2026-11-13-美投-MCD-全框架分析.md
 LLY,Eli Lilly（礼来）,68,,1040,720,,1040-1120,830-900,620-700,,2026-11-14,见报告,stocks/healthcare/LLY.md,2026-11-14-美投-LLY-全框架分析.md
 MRNA,Moderna,51,,,,,,,,,2026-11-14,见报告,stocks/healthcare/MRNA.md,2026-11-14-美股博士-MRNA-全框架分析.md
