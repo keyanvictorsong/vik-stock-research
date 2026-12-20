@@ -22,7 +22,7 @@ ANT,Anthropic,58,中,67,40,,52-58,40-45,26-30,2%,2026-11-13,不认购，档位�
 REGN,Regeneron（再生元）,67,,975,810,,815-845,700-730,600-620,,2026-11-01,仅总表记录，无存档报告,stocks/healthcare/REGN.md,
 IREN,IREN Limited,48,中,29,23,,19-21,16-18,,,2026-11-11,当时已进入第一档，经营与融资条件尚未完全确认，暂不列买入候选,stocks/ai-compute-cloud/IREN.md,2026-11-11-新云组-NBIS_IREN_CRWV_CBRS.md
 NBIS,Nebius Group,52,中,140,92,45,76-84,58-64,44-50,1.5-2%,2026-11-12,财报后复核仍观察，第一档需先确认 ARR 或全年营收达标,stocks/ai-compute-cloud/NBIS.md,2026-11-12-NBIS-框架重跑.md
-KOID,KraneShares 人形机器人与具身智能 ETF,,,28,24,,27-28,22-24,18-19,,2026-11-01,仅总表记录，无存档报告,etfs/thematic-robotics/KOID.md,
+KOID,KraneShares Global Humanoid Robotics and Physical AI Index ETF（人形机器人 ETF）,,,28.82,24.49,,25.94,19.59,15.92,,2026-12-20,偏贵。收盘34.51（12/18），预期市盈率22.75倍，同类ROBO为19.38倍。基础价值=每份预期盈利1.5169×19倍，保守价值按预期增长兑现一半；首档为基础价值九折，二档为保守价值八折。未评分。,etfs/thematic-robotics/KOID.md,2026-12-20-KOID.md
 ORBX,Global X Space Tech ETF（太空科技 ETF）,,,35,29,,30-32,24-26,20-22,,2026-11-01,仅总表记录，无存档报告,etfs/thematic-space/ORBX.md,
 SPCX,SpaceX,58,,165-177,33-37,,135,103-120,,,2026-10-27,见报告,stocks/space/SPCX.md,2026-10-27_SPCX_三情景估值_老汤视频.md
 MU,Micron Technology（美光）,68,,1100-1250,450-550,,,,,,2026-10-27,见报告,stocks/ai-semiconductors/MU.md,2026-10-27_NicolasYoung_地缘-Anthropic-HBM_深度分析.md

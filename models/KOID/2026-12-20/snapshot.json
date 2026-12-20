@@ -1,0 +1,176 @@
+{
+  "quote": {
+    "symbol": "KOID",
+    "date": "2026-12-18",
+    "close_usd": 34.51,
+    "vs_peak_pct": -20.23,
+    "vs_first_close_pct": 36.35,
+    "vs_2025_end_pct": 8.35,
+    "vs_close_before_old_record_pct": 3.37
+  },
+  "observed_stockanalysis": {
+    "pe": 32.54,
+    "forward_pe": 22.75,
+    "eps_trailing_per_share": 1.0605,
+    "eps_forward_per_share": 1.5169,
+    "implied_earnings_growth_pct": 43.03,
+    "earnings_per_100usd_trailing": 3.07,
+    "earnings_per_100usd_forward": 4.4,
+    "peers": {
+      "ROBO": {
+        "pe": 27.47,
+        "forward_pe": 19.38,
+        "koid_forward_premium_pct": 17.39
+      },
+      "BOTZ": {
+        "pe": 30.21,
+        "forward_pe": 24.09,
+        "koid_forward_premium_pct": -5.56
+      },
+      "ACWI": {
+        "pe": 19.03,
+        "forward_pe": 15.11,
+        "koid_forward_premium_pct": 50.56
+      },
+      "SPY": {
+        "pe": 22.04,
+        "forward_pe": 17.89,
+        "koid_forward_premium_pct": 27.17
+      }
+    }
+  },
+  "observed_lookthrough": {
+    "trailing_pe": 37.47,
+    "trailing_coverage_pct": 98.41,
+    "trailing_pe_profitable_only": 30.3,
+    "forward_pe": 23.6,
+    "forward_coverage_pct": 96.35,
+    "price_to_sales": 2.64,
+    "sales_coverage_pct": 100.0,
+    "weighted_median_trailing_pe_profitable": 36.97,
+    "weighted_median_forward_pe": 24.94,
+    "loss_maker_weight_pct": 11.44,
+    "loss_makers": [
+      "277810.KQ",
+      "9880.HK",
+      "108490.KQ",
+      "9660.HK",
+      "MP",
+      "SHA0.DE"
+    ],
+    "trailing_pe_over_100_weight_pct": 11.09,
+    "implied_growth_pct": 58.76,
+    "sensitivity_missing_as_bad": {
+      "trailing_pe": 40.52,
+      "forward_pe": 24.14
+    },
+    "groups": {
+      "传感器·视觉·连接": {
+        "weight_pct": 20.4,
+        "trailing_pe": 23.94,
+        "forward_pe": 19.44,
+        "loss_makers": []
+      },
+      "关节·减速器·丝杠·电机": {
+        "weight_pct": 36.76,
+        "trailing_pe": 42.92,
+        "forward_pe": 25.65,
+        "loss_makers": [
+          "SHA0.DE"
+        ]
+      },
+      "制造·集成·自动化": {
+        "weight_pct": 6.81,
+        "trailing_pe": 16.88,
+        "forward_pe": 11.57,
+        "loss_makers": []
+      },
+      "整机": {
+        "weight_pct": 12.87,
+        "trailing_pe": "亏损合计为负",
+        "forward_pe": 111.79,
+        "loss_makers": [
+          "277810.KQ",
+          "9880.HK",
+          "108490.KQ"
+        ]
+      },
+      "稀土·材料": {
+        "weight_pct": 5.41,
+        "trailing_pe": 61.83,
+        "forward_pe": 27.57,
+        "loss_makers": [
+          "MP"
+        ]
+      },
+      "芯片": {
+        "weight_pct": 17.32,
+        "trailing_pe": 36.85,
+        "forward_pe": 20.39,
+        "loss_makers": [
+          "9660.HK"
+        ]
+      }
+    },
+    "listing_markets": {
+      "美国": {
+        "count": 21,
+        "weight_pct": 40.99
+      },
+      "中国 A 股": {
+        "count": 11,
+        "weight_pct": 25.79
+      },
+      "日本": {
+        "count": 6,
+        "weight_pct": 10.72
+      },
+      "欧洲": {
+        "count": 5,
+        "weight_pct": 8.57
+      },
+      "韩国": {
+        "count": 3,
+        "weight_pct": 5.43
+      },
+      "香港": {
+        "count": 2,
+        "weight_pct": 3.95
+      },
+      "台湾": {
+        "count": 1,
+        "weight_pct": 2.1
+      },
+      "澳大利亚": {
+        "count": 1,
+        "weight_pct": 2.02
+      }
+    }
+  },
+  "scenario": {
+    "base_multiple": 19,
+    "base_value": 28.82,
+    "conservative_eps": 1.2887,
+    "conservative_value": 24.49,
+    "tier1": 25.94,
+    "tier2": 19.59,
+    "tier3_not_for_video": 15.92,
+    "price_vs_base_pct": 19.74,
+    "price_vs_conservative_pct": 40.94,
+    "drop_to_tier1_pct": -24.84,
+    "drop_to_tier2_pct": -43.24,
+    "drop_to_tier3_pct": -53.88,
+    "tier1_forward_pe": 17.1,
+    "tier2_forward_pe": 12.91,
+    "tier3_forward_pe": 10.49,
+    "forward_eps_needed_for_19x_at_price": 1.82,
+    "stress_forecast_cut20_at_19x": 23.06,
+    "multiple_paid_now_forward": 22.75,
+    "growth_needed_at_19x_to_justify_price_pct": 71.26,
+    "at_14_19_24x": [
+      21.24,
+      28.82,
+      36.41
+    ]
+  }
+}

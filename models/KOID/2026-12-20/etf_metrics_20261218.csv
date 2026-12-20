@@ -1,0 +1,6 @@
+symbol,fund,close_usd,market_time_et,pe,forward_pe,expense_pct,holdings,source_url,fetched_utc
+KOID,KraneShares Global Humanoid Robotics and Physical AI Index ETF,34.51,2026-12-18 16:00,32.54,22.75,0.69,59,https://stockanalysis.com/etf/koid/,2026-12-20T20:45Z
+ROBO,ROBO Global Robotics & Automation Index ETF,71.23,2026-12-18 16:00,27.47,19.38,0.95,91,https://stockanalysis.com/etf/robo/,2026-12-20T20:46Z
+BOTZ,Global X Robotics & Artificial Intelligence ETF,31.06,2026-12-18 16:00,30.21,24.09,0.68,83,https://stockanalysis.com/etf/botz/,2026-12-20T20:46Z
+ACWI,iShares MSCI ACWI ETF,149.01,2026-12-18 16:00,19.03,15.11,0.32,,https://stockanalysis.com/etf/acwi/,2026-12-20T20:46Z
+SPY,SPDR S&P 500 ETF Trust,727.39,2026-12-18 16:00,22.04,17.89,0.09,,https://stockanalysis.com/etf/spy/,2026-12-20T20:46Z

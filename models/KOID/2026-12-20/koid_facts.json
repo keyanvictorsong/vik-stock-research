@@ -1,0 +1,44 @@
+{
+  "_note": "观测数据。KOID 价格节点摘自 Yahoo Finance 日收盘历史（未复权，2026-12-20 用 yfinance 下载）；基金资料来自 KraneShares 官网。",
+  "fund": "KraneShares Global Humanoid Robotics and Physical AI Index ETF",
+  "index": "MerQube Global Humanoid Robotics and Physical AI Index",
+  "inception": "2025-06-04",
+  "net_assets_usd": 326552773,
+  "expense_net_pct": 0.69,
+  "expense_gross_pct": 0.79,
+  "holdings_count_equities": 50,
+  "holdings_as_of": "2026-12-18",
+  "fund_source_url": "https://kraneshares.com/koid/",
+  "fund_fetched": "2026-12-20",
+  "price_source_url": "https://finance.yahoo.com/quote/KOID/history/",
+  "price_fetched_utc": "2026-12-20T20:45Z",
+  "quote_date": "2026-12-18",
+  "close_usd": 34.51,
+  "first_close": {
+    "date": "2025-06-05",
+    "close_usd": 25.31
+  },
+  "peak_close": {
+    "date": "2026-05-26",
+    "close_usd": 43.26
+  },
+  "lowest_close": {
+    "date": "2025-06-20",
+    "close_usd": 24.86
+  },
+  "close_52w_low": {
+    "date": "2026-11-20",
+    "close_usd": 28.68
+  },
+  "close_2025_end": {
+    "date": "2025-12-31",
+    "close_usd": 31.85
+  },
+  "nav_6m_to_2026_11_30_pct": -19.96,
+  "nav_since_inception_to_2026_11_30_pct": 34.81,
+  "close_before_old_record": {
+    "date": "2026-10-30",
+    "close_usd": 33.385,
+    "note": "2026-11-01 旧记录未写比较价，取其前最后一个交易日收盘作参照"
+  }
+}
