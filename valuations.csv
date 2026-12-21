@@ -16,7 +16,7 @@ CHKP,Check Point Software,70,中,149.39,126.51,86.86,120-134,,,,2026-12-17,收�
 ANET,Arista Networks,67,中,175,130,,158-166,128-136,95-105,4%,2026-11-25,现行结论,stocks/ai-semiconductors/ANET.md,2026-11-25-ANET-第一档触发增量重跑.md
 AMD,Advanced Micro Devices,63,中,480,270,,390-410,295-315,205-225,3%,2026-11-26,现行结论,stocks/ai-semiconductors/AMD.md,2026-11-26-AMD-第一档触发增量重跑.md
 RKLB,Rocket Lab,51,中,19,12,,20-23,13-15,8-10,1.5-2%,2026-11-21,现行结论,stocks/space/RKLB.md,2026-11-21-健博-RKLB-全框架分析.md
-DELL,Dell Technologies（戴尔）,58,中,270,215,,195-215,155-170,115-130,2%,2026-11-25,现行结论,stocks/servers-storage/DELL.md,2026-11-25-Ethan-DELL-HPE-服务器与存储分析.md
+DELL,Dell Technologies（戴尔）,58,中,270,215,,195-215,155-170,115-130,2%,2026-12-20,偏贵，不买。收盘354.25（12/18），基础约270、保守约215不变。首档须单季新接AI订单400亿以上且积压订单没下修，二档须服务器利润率守在11%以上、英伟达整机供货没扩大到戴尔大客户。,stocks/servers-storage/DELL.md,2026-12-20-DELL.md
 HPE,Hewlett Packard Enterprise,54,,,,,,,,,2026-11-25,观察，不设档,stocks/servers-storage/HPE.md,2026-11-25-Ethan-DELL-HPE-服务器与存储分析.md
 ANT,Anthropic,58,中,67,40,,52-58,40-45,26-30,2%,2026-11-13,不认购，档位上市后生效,stocks/ai-software/ANT.md,2026-11-13-美投-Anthropic招股书更新-增量复核.md
 REGN,Regeneron（再生元）,67,,975,810,,815-845,700-730,600-620,,2026-11-01,仅总表记录，无存档报告,stocks/healthcare/REGN.md,

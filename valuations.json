@@ -300,10 +300,10 @@
   "tier2": "155-170",
   "tier3": "115-130",
   "position_cap": "2%",
-  "last_updated": "2026-11-25",
-  "status": "现行结论",
+  "last_updated": "2026-12-20",
+  "status": "偏贵，不买。收盘354.25（12/18），基础约270、保守约215不变。首档须单季新接AI订单400亿以上且积压订单没下修，二档须服务器利润率守在11%以上、英伟达整机供货没扩大到戴尔大客户。",
   "company_page": "stocks/servers-storage/DELL.md",
-  "latest_report": "2026-11-25-Ethan-DELL-HPE-服务器与存储分析.md"
+  "latest_report": "2026-12-20-DELL.md"
  },
  {
   "ticker": "HPE",
