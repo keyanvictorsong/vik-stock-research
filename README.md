@@ -74,7 +74,7 @@ cd vik-stock-research
 ### 个股（[stocks/](stocks/README.md)）
 
 - [大型科技与互联网](stocks/mega-tech/README.md)：GOOGL、MSFT、META、AMZN
-- [AI 半导体与网络](stocks/ai-semiconductors/README.md)：NVDA、AMD、AVGO、ANET、INTC、MU
+- [AI 半导体与网络](stocks/ai-semiconductors/README.md)：NVDA、AMD、AVGO、ANET、INTC、MU · [美光 12 月 22 日收盘复核](reports/2026-12-22-MU.md)
 - [AI 算力与新云](stocks/ai-compute-cloud/README.md)：CBRS、NBIS、IREN、CRWV
 - [AI 电力与能源](stocks/ai-power-energy/README.md)：CEG、VST、GEV、VRT、NEE、ETN、PWR
 - [网络安全](stocks/cybersecurity/README.md)：CHKP、FTNT、PANW、CRWD、NET、ZS · [六家公司估值与换股情景](reports/2026-12-17-cybersecurity.md)
