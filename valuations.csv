@@ -15,7 +15,7 @@ AVGO,Broadcom（博通）,76,中,360,215,,255-270,210-225,150-165,10%,2026-11-05
 CHKP,Check Point Software,70,中,149.39,126.51,86.86,120-134,,,,2026-12-17,收盘 166.93 美元。等收入止跌、订阅增长及产品降幅收窄，旧三档和上限暂停。,stocks/cybersecurity/CHKP.md,2026-12-17-cybersecurity.md
 ANET,Arista Networks,67,中,175,130,,158-166,128-136,95-105,4%,2026-11-25,现行结论,stocks/ai-semiconductors/ANET.md,2026-11-25-ANET-第一档触发增量重跑.md
 AMD,Advanced Micro Devices,63,中,480,270,,390-410,295-315,205-225,3%,2026-11-26,现行结论,stocks/ai-semiconductors/AMD.md,2026-11-26-AMD-第一档触发增量重跑.md
-RKLB,Rocket Lab,51,中,19,12,,20-23,13-15,8-10,1.5-2%,2026-11-21,现行结论,stocks/space/RKLB.md,2026-11-21-健博-RKLB-全框架分析.md
+RKLB,Rocket Lab,51,中,19,12,,20-23,13-15,8-10,1.5-2%,2026-12-22,高估，不买。收盘56.24（12/22），基础约19、保守约12不变；铱星12/17提前交割，收入8.717亿、EBITDA利润率57%与上期假设一致；现价约为基础价值3倍，中子号仍不早于2027年。,stocks/space/RKLB.md,2026-12-22-RKLB.md
 DELL,Dell Technologies（戴尔）,58,中,270,215,,195-215,155-170,115-130,2%,2026-12-20,偏贵，不买。收盘354.25（12/18），基础约270、保守约215不变。首档须单季新接AI订单400亿以上且积压订单没下修，二档须服务器利润率守在11%以上、英伟达整机供货没扩大到戴尔大客户。,stocks/servers-storage/DELL.md,2026-12-20-DELL.md
 HPE,Hewlett Packard Enterprise,54,,,,,,,,,2026-11-25,观察，不设档,stocks/servers-storage/HPE.md,2026-11-25-Ethan-DELL-HPE-服务器与存储分析.md
 ANT,Anthropic,58,中,67,40,,52-58,40-45,26-30,2%,2026-11-13,不认购，档位上市后生效,stocks/ai-software/ANT.md,2026-11-13-美投-Anthropic招股书更新-增量复核.md
@@ -24,7 +24,7 @@ IREN,IREN Limited,48,中,29,23,,19-21,16-18,,,2026-11-11,当时已进入第一�
 NBIS,Nebius Group,52,中,140,92,45,76-84,58-64,44-50,1.5-2%,2026-11-12,财报后复核仍观察，第一档需先确认 ARR 或全年营收达标,stocks/ai-compute-cloud/NBIS.md,2026-11-12-NBIS-框架重跑.md
 KOID,KraneShares Global Humanoid Robotics and Physical AI Index ETF（人形机器人 ETF）,,,28.82,24.49,,25.94,19.59,15.92,,2026-12-20,偏贵。收盘34.51（12/18），预期市盈率22.75倍，同类ROBO为19.38倍。基础价值=每份预期盈利1.5169×19倍，保守价值按预期增长兑现一半；首档为基础价值九折，二档为保守价值八折。未评分。,etfs/thematic-robotics/KOID.md,2026-12-20-KOID.md
 ORBX,Global X Space Tech ETF（太空科技 ETF）,,,35,29,,30-32,24-26,20-22,,2026-11-01,仅总表记录，无存档报告,etfs/thematic-space/ORBX.md,
-SPCX,SpaceX,58,,165-177,33-37,,135,103-120,,,2026-10-27,见报告,stocks/space/SPCX.md,2026-10-27_SPCX_三情景估值_老汤视频.md
+SPCX,SpaceX,58,,165-177,33-37,,135,103-120,,,2026-12-22,合理略偏便宜，不是明显低估。收盘150.35（12/22），三情景现值坏约35、中间约165-177、好约400，加权约170，不变。星舰第16次试飞两级回收不改数值（航天分部只占收入约12%）；新增改判信号：两级回收后迟迟不能重飞。,stocks/space/SPCX.md,2026-12-22-SPCX.md
 MU,Micron Technology（美光）,68,,1100-1250,450-550,,,,,,2026-10-27,见报告,stocks/ai-semiconductors/MU.md,2026-10-27_NicolasYoung_地缘-Anthropic-HBM_深度分析.md
 NU,Nu Holdings,72,,15.5-16.7,8.5,,11.5-12.5,10.5,9,,2026-10-28,见报告,stocks/fintech/NU.md,2026-10-28_Nick_NU-SOFI_Ace_RKLB_深度分析.md
 SOFI,SoFi Technologies,62,中,15-19,,8-10,13.00,10.50,,,2026-12-20,合理偏便宜。收盘13.13（12/18），2027年每股盈利0.90对应14.6倍。首档13需核销率不恶化，二档10.5需业务不变差、加息方向明朗。,stocks/fintech/SOFI.md,2026-12-20-oracle-sofi.md
