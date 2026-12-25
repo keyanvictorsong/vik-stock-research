@@ -83,6 +83,7 @@ cd vik-stock-research
 - [航天太空](stocks/space/README.md)：RKLB、SPCX · [星舰两级回收后复核 SpaceX](reports/2026-12-22-SPCX.md) · [铱星交割后复核 Rocket Lab](reports/2026-12-22-RKLB.md)
 - [服务器与存储](stocks/servers-storage/README.md)：DELL、HPE、SNDK · [戴尔 12 月 18 日收盘复核](reports/2026-12-20-DELL.md)
 - [AI 与企业软件](stocks/ai-software/README.md)：ANT、ORCL、ZETA · [甲骨文财报与英伟达估值](reports/2026-12-16-oracle-nvidia.md) · [甲骨文与 SoFi 12 月 18 日收盘复核](reports/2026-12-20-oracle-sofi.md) · [Zeta 12 月 21 日首次覆盖](reports/2026-12-21-ZETA.md)
+- [电动车与自动驾驶](stocks/ev-autonomy/README.md)：TSLA · [特斯拉 12 月 24 日收盘首次覆盖](reports/2026-12-25-TSLA.md)
 - [消费餐饮](stocks/consumer/README.md)：MCD
 - [工程机械与工业动力](stocks/industrials/README.md)：CAT
 - [多元控股](stocks/conglomerate/README.md)：BRK.B

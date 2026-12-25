@@ -916,5 +916,22 @@
   "status": "12月11日收盘530，略贵。按下一年17倍估，观察交付、利润率与预收。三档为复核价",
   "company_page": "stocks/industrials/CAT.md",
   "latest_report": "2026-12-12-CAT.md"
+ },
+ {
+  "ticker": "TSLA",
+  "company": "Tesla（特斯拉）",
+  "score": "50",
+  "confidence": "中低",
+  "base_value": "140",
+  "conservative_value": "45",
+  "bear_value": "45",
+  "tier1": "140",
+  "tier2": "100",
+  "tier3": "50",
+  "position_cap": "",
+  "last_updated": "2026-12-25",
+  "status": "很贵，不买，观察。收盘393.52（12/24），基础约140、保守约45、乐观约300（CEO奖励运营目标全部做到）。1.56万亿市值里约1.35万亿是给robotaxi、FSD增长和Optimus付的钱，现价高于乐观情景。首档140以下小仓验证，二档100以下，三档50以下。",
+  "company_page": "stocks/ev-autonomy/TSLA.md",
+  "latest_report": "2026-12-25-TSLA.md"
  }
 ]

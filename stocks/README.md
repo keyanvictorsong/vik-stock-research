@@ -9,6 +9,7 @@
 - [工程机械与工业动力](industrials/README.md)：CAT
 - [多元控股](conglomerate/README.md)：BRK.B
 - [消费餐饮](consumer/README.md)：MCD
+- [电动车与自动驾驶](ev-autonomy/README.md)：TSLA
 - [网络安全](cybersecurity/README.md)：CHKP, CRWD, FTNT, NET, PANW, ZS
 - [金融科技](fintech/README.md)：HOOD, NU, SOFI
 - [医疗健康](healthcare/README.md)：LLY, MRNA, REGN
