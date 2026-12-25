@@ -11,6 +11,8 @@ SHARES_OUT = 4106.3      # M, 10-Q cover, 2026-09-30
 SHARES_DIL = 4195.0      # M, Q3 2026 diluted weighted average
 NET_DEBT = 7.1           # $B, letter: gross debt 15.3 - cash 8.2
 R = 0.10                 # required return / discount rate (assumption)
+UST10 = 0.0503           # 10-year Treasury yield, 2026-12-24 (Yahoo Finance ^TNX)
+AVG_10Y = 50.27          # mean daily close over 2,520 sessions to 2026-12-24
 
 # --- observed ---------------------------------------------------------------------------------------
 EPS_2025 = 2.53
@@ -77,8 +79,13 @@ def main():
     print()
     base, cons = vals["base"], vals["conservative"]
     print(f"base ~{base:.0f}, conservative ~{cons:.0f}; price vs base {PRICE/base-1:+.1%}")
-    print(f"tier1 = base x 0.8 = {base*0.8:.1f} -> 60 ; tier2 ~ conservative = {cons:.1f} -> 50 ; "
-          f"tier3 = conservative x 0.75 = {cons*0.75:.1f} -> 38 (not in video)")
+    print(f"tier1 ~ conservative = {cons:.1f} -> 50 ; tier2 ~ bear {vals['bear']:.1f} plus a margin -> 40")
+    for cap in (PRICE * SHARES_OUT / 1e3, 200.0):
+        print(f"market cap ${cap:.0f}B = ${cap*1e3/SHARES_OUT:.1f}/sh: core FCF yield {FCF_2026_CORE/cap:.1%} "
+              f"(10-year Treasury {UST10:.2%} on 2026-12-24)")
+    for t in (50, 40):
+        print(f"tier {t}: {t/CONS[2027]:.1f}x 2027 consensus, market cap ${t*SHARES_OUT/1e3:.0f}B, core FCF yield {FCF_PS_CORE/t:.1%}")
+    print(f"average daily close, last 2,520 sessions: {AVG_10Y} (Yahoo Finance, split-adjusted)")
     # what the price implies: method 1 solved for 2029 EPS at 16x and 20x
     for pe in (16, 20):
         print(f"price {PRICE} needs 2029 EPS {PRICE*(1+R)**3/pe:.2f} at {pe}x (10%/yr)")
