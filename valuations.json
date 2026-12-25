@@ -933,5 +933,22 @@
   "status": "很贵，不买，观察。收盘393.52（12/24），基础约140、保守约45、乐观约300（CEO奖励运营目标全部做到）。1.56万亿市值里约1.35万亿是给robotaxi、FSD增长和Optimus付的钱，现价高于乐观情景。首档140以下小仓验证，二档100以下，三档50以下。",
   "company_page": "stocks/ev-autonomy/TSLA.md",
   "latest_report": "2026-12-25-TSLA.md"
+ },
+ {
+  "ticker": "NFLX",
+  "company": "Netflix（奈飞）",
+  "score": "68",
+  "confidence": "中",
+  "base_value": "73",
+  "conservative_value": "50",
+  "bear_value": "37",
+  "tier1": "60",
+  "tier2": "50",
+  "tier3": "38",
+  "position_cap": "",
+  "last_updated": "2026-12-25",
+  "status": "合理偏便宜，便宜得不多。收盘65.59（12/24），基础约73、保守约50、熊市约37、乐观约100（拆股后口径）。从高点跌一半多主要是收入增速放慢加原来估值太高，中间夹着华纳收购战；涨价后流失率仍在改善。按2027年一致预期约17.4倍。首档60以下小仓，二档50以下，三档38以下。",
+  "company_page": "stocks/mega-tech/NFLX.md",
+  "latest_report": "2026-12-25-NFLX.md"
  }
 ]

@@ -13,6 +13,6 @@
 - [网络安全](cybersecurity/README.md)：CHKP, CRWD, FTNT, NET, PANW, ZS
 - [金融科技](fintech/README.md)：HOOD, NU, SOFI
 - [医疗健康](healthcare/README.md)：LLY, MRNA, REGN
-- [大型科技与互联网](mega-tech/README.md)：AMZN, GOOGL, META, MSFT
+- [大型科技与互联网](mega-tech/README.md)：AMZN, GOOGL, META, MSFT, NFLX
 - [服务器与存储](servers-storage/README.md)：DELL, HPE, SNDK
 - [航天太空](space/README.md)：RKLB, SPCX
