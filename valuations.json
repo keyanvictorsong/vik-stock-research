@@ -784,19 +784,19 @@
  {
   "ticker": "FTNT",
   "company": "Fortinet",
-  "score": "71",
+  "score": "69",
   "confidence": "中",
   "base_value": "111.14",
   "conservative_value": "93.41",
   "bear_value": "62.46",
   "tier1": "89-100",
-  "tier2": "",
+  "tier2": "75-84",
   "tier3": "",
   "position_cap": "",
-  "last_updated": "2026-12-17",
-  "status": "收盘 179.48 美元。等 FY27 增长和服务激活确认，旧三档暂停。",
+  "last_updated": "2026-12-26",
+  "status": "明显偏贵。收盘202.14（12/24，上市以来最高收盘），基础约111、保守约93、压力约62，模型和12/17相同。今年股价涨155%，每股经营现金流涨52%，倍数涨67%。撑住现价要五年收入每年增约27%。首档89–100，二档75–84，都要先看到服务收入指引止降。",
   "company_page": "stocks/cybersecurity/FTNT.md",
-  "latest_report": "2026-12-17-cybersecurity.md"
+  "latest_report": "2026-12-26-FTNT.md"
  },
  {
   "ticker": "NET",

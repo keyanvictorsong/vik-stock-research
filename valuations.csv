@@ -45,7 +45,7 @@ XLU,Utilities Select Sector SPDR ETF（公用事业 ETF）,65,,41.87,,,39.10,,,,
 VPU,Vanguard Utilities ETF,64,,181.52,,,170.46,,,,2026-12-15,180.77 美元，按 17 倍预期盈利估算大致合理。按当时分派和 3.05% 计算约 170.46 再研究。12 月 16 日除息后的复算见专题。评分沿用 2026-11-11。,etfs/energy-utilities/VPU.md,2026-12-15-power-etfs.md
 GRID,First Trust Smart Grid Infrastructure ETF（智能电网 ETF）,63,,129.80,,,116.82,,,,2026-12-15,149.76 美元，按 16 倍预期盈利估算偏贵。基准 129.80，再打九折至 116.82 复核订单与现金流。评分沿用 2026-11-11。,etfs/energy-utilities/GRID.md,2026-12-15-power-etfs.md
 XLE,Energy Select Sector SPDR ETF（能源 ETF）,58,,,,,52-54,45-47,38-40,,2026-12-15,56.96 美元，油气盈利若下修三成，价格不变时预期市盈率由 10.15 升至 14.50 倍。未重估完整商品周期，旧价格区间只供回顾。表中评分和所有估值、档位沿用 2026-11-11。,etfs/energy-utilities/XLE.md,2026-12-15-power-etfs.md
-FTNT,Fortinet,71,中,111.14,93.41,62.46,89-100,,,,2026-12-17,收盘 179.48 美元。等 FY27 增长和服务激活确认，旧三档暂停。,stocks/cybersecurity/FTNT.md,2026-12-17-cybersecurity.md
+FTNT,Fortinet,69,中,111.14,93.41,62.46,89-100,75-84,,,2026-12-26,明显偏贵。收盘202.14（12/24，上市以来最高收盘），基础约111、保守约93、压力约62，模型和12/17相同。今年股价涨155%，每股经营现金流涨52%，倍数涨67%。撑住现价要五年收入每年增约27%。首档89–100，二档75–84，都要先看到服务收入指引止降。,stocks/cybersecurity/FTNT.md,2026-12-26-FTNT.md
 NET,Cloudflare,57,低,141.67,110.15,29.23,99-113,,,,2026-12-17,收盘 366.05 美元。先核实新合同验收、资金投入与后续回款。,stocks/cybersecurity/NET.md,2026-12-17-cybersecurity.md
 PANW,Palo Alto Networks,64,中低,181.99,149.05,82.08,127-146,,,,2026-12-17,收盘 465.99 美元。剔除并表范围变化看增长，新增收购后按股数复算。,stocks/cybersecurity/PANW.md,2026-12-17-cybersecurity.md
 CRWD,CrowdStrike,63,低,91.51,74.27,26.41,64-73,,,,2026-12-17,收盘 241.10 美元。独立经营参考。若按原比例完成收购，无协同情景 70–81。,stocks/cybersecurity/CRWD.md,2026-12-17-cybersecurity.md

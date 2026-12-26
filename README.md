@@ -77,7 +77,7 @@ cd vik-stock-research
 - [AI 半导体与网络](stocks/ai-semiconductors/README.md)：NVDA、AMD、AVGO、ANET、INTC、MU · [美光 12 月 22 日收盘复核](reports/2026-12-22-MU.md)
 - [AI 算力与新云](stocks/ai-compute-cloud/README.md)：CBRS、NBIS、IREN、CRWV
 - [AI 电力与能源](stocks/ai-power-energy/README.md)：CEG、VST、GEV、VRT、NEE、ETN、PWR
-- [网络安全](stocks/cybersecurity/README.md)：CHKP、FTNT、PANW、CRWD、NET、ZS · [六家公司估值与换股情景](reports/2026-12-17-cybersecurity.md)
+- [网络安全](stocks/cybersecurity/README.md)：CHKP、FTNT、PANW、CRWD、NET、ZS · [六家公司估值与换股情景](reports/2026-12-17-cybersecurity.md) · [Fortinet 12 月 24 日收盘复核](reports/2026-12-26-FTNT.md)
 - [金融科技](stocks/fintech/README.md)：HOOD、SOFI、NU · [SoFi 与甲骨文 12 月 18 日收盘复核](reports/2026-12-20-oracle-sofi.md)
 - [医疗健康](stocks/healthcare/README.md)：REGN、LLY、MRNA
 - [航天太空](stocks/space/README.md)：RKLB、SPCX · [星舰两级回收后复核 SpaceX](reports/2026-12-22-SPCX.md) · [铱星交割后复核 Rocket Lab](reports/2026-12-22-RKLB.md)
