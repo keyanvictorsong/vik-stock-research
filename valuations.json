@@ -19,7 +19,7 @@
  {
   "ticker": "GOOGL",
   "company": "Alphabet（谷歌）",
-  "score": "68",
+  "score": "66",
   "confidence": "中",
   "base_value": "268.73",
   "conservative_value": "223.26",
@@ -28,27 +28,27 @@
   "tier2": "179-190",
   "tier3": "",
   "position_cap": "",
-  "last_updated": "2026-12-16",
-  "status": "收盘266.00，2027年预期17.26倍。仅比较云平台，评分及价位沿用12月12日模型。",
+  "last_updated": "2026-12-26",
+  "status": "偏贵。收盘292.91（12/24）。基础约269、现金流折现约258、回收慢约223，经营假设与两档沿用12月12日模型。连续两季经营现金流盖不住固定资产购置。撑住现价按17倍要2027年营业利润约2072亿。",
   "company_page": "stocks/mega-tech/GOOGL.md",
-  "latest_report": "2026-12-16-oracle-nvidia.md"
+  "latest_report": "2026-12-26-GOOGL.md"
  },
  {
   "ticker": "MSFT",
   "company": "Microsoft（微软）",
-  "score": "66",
-  "confidence": "",
-  "base_value": "500-520",
-  "conservative_value": "",
+  "score": "68",
+  "confidence": "中",
+  "base_value": "440.85",
+  "conservative_value": "233.67",
   "bear_value": "",
-  "tier1": "440-455",
-  "tier2": "380-400",
+  "tier1": "400",
+  "tier2": "350",
   "tier3": "",
   "position_cap": "",
-  "last_updated": "2026-12-16",
-  "status": "收盘422.29，2027日历年预期约19.05倍。仅比较云平台，评分及价位沿用11月2日模型。",
+  "last_updated": "2026-12-26",
+  "status": "略贵。收盘466.63（12/24）。盈利法约476、现金流法约405，各半得基础约441。首档400、二档350，是基础价值的九折和八折。近四季自由现金流约600亿，为净利润的42%。只按现金流法撑住现价，第十年现金利润率要到32.24%。",
   "company_page": "stocks/mega-tech/MSFT.md",
-  "latest_report": "2026-12-16-oracle-nvidia.md"
+  "latest_report": "2026-12-26-MSFT.md"
  },
  {
   "ticker": "META",
