@@ -75,14 +75,14 @@ cd vik-stock-research
 
 - [大型科技与互联网](stocks/mega-tech/README.md)：GOOGL、MSFT、META、AMZN、NFLX · [奈飞 12 月 24 日收盘首次覆盖](reports/2026-12-25-NFLX.md) · [亚马逊](reports/2026-12-26-AMZN.md)、[微软](reports/2026-12-26-MSFT.md)、[谷歌](reports/2026-12-26-GOOGL.md) 12 月 24 日收盘复核
 - [AI 半导体与网络](stocks/ai-semiconductors/README.md)：NVDA、AMD、AVGO、ANET、INTC、MU · [美光 12 月 22 日收盘复核](reports/2026-12-22-MU.md)
-- [AI 算力与新云](stocks/ai-compute-cloud/README.md)：CBRS、NBIS、IREN、CRWV
+- [AI 算力与新云](stocks/ai-compute-cloud/README.md)：CBRS、NBIS、IREN、CRWV · 12 月 24 日收盘复核 [CoreWeave](reports/2026-12-26-CRWV.md)、[Nebius](reports/2026-12-26-NBIS.md)、[IREN](reports/2026-12-26-IREN.md)
 - [AI 电力与能源](stocks/ai-power-energy/README.md)：CEG、VST、GEV、VRT、NEE、ETN、PWR
 - [网络安全](stocks/cybersecurity/README.md)：CHKP、FTNT、PANW、CRWD、NET、ZS · [六家公司估值与换股情景](reports/2026-12-17-cybersecurity.md) · [Fortinet 12 月 24 日收盘复核](reports/2026-12-26-FTNT.md)
 - [金融科技](stocks/fintech/README.md)：HOOD、SOFI、NU · [SoFi 与甲骨文 12 月 18 日收盘复核](reports/2026-12-20-oracle-sofi.md)
 - [医疗健康](stocks/healthcare/README.md)：REGN、LLY、MRNA
 - [航天太空](stocks/space/README.md)：RKLB、SPCX · [星舰两级回收后复核 SpaceX](reports/2026-12-22-SPCX.md) · [铱星交割后复核 Rocket Lab](reports/2026-12-22-RKLB.md)
 - [服务器与存储](stocks/servers-storage/README.md)：DELL、HPE、SNDK · [戴尔 12 月 18 日收盘复核](reports/2026-12-20-DELL.md)
-- [AI 与企业软件](stocks/ai-software/README.md)：ANT、ORCL、ZETA · [甲骨文财报与英伟达估值](reports/2026-12-16-oracle-nvidia.md) · [甲骨文与 SoFi 12 月 18 日收盘复核](reports/2026-12-20-oracle-sofi.md) · [Zeta 12 月 21 日首次覆盖](reports/2026-12-21-ZETA.md)
+- [AI 与企业软件](stocks/ai-software/README.md)：ANT、ORCL、ZETA · [甲骨文财报与英伟达估值](reports/2026-12-16-oracle-nvidia.md) · [甲骨文与 SoFi 12 月 18 日收盘复核](reports/2026-12-20-oracle-sofi.md) · [甲骨文 12 月 24 日收盘复核](reports/2026-12-26-ORCL.md) · [Zeta 12 月 21 日首次覆盖](reports/2026-12-21-ZETA.md)
 - [电动车与自动驾驶](stocks/ev-autonomy/README.md)：TSLA · [特斯拉 12 月 24 日收盘首次覆盖](reports/2026-12-25-TSLA.md)
 - [消费餐饮](stocks/consumer/README.md)：MCD
 - [工程机械与工业动力](stocks/industrials/README.md)：CAT

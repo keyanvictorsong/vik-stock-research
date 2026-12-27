@@ -6,7 +6,7 @@ META,Meta Platforms,59,,590,480,,500-525,435-460,375-400,,2026-11-14,档位为�
 AMZN,Amazon（亚马逊）,66,中,243.81,178.10,88.63,205,150,,,2026-12-26,偏贵。收盘274.21（12/24）。分部法约284、现金流法约204，各半得基础约244，保守约178、压力约89。首档205以下、二档150以下，都打八五折。前三季经营现金1138亿，净资本开支1722亿。撑住现价要2031年企业自由现金流约2759亿。,stocks/mega-tech/AMZN.md,2026-12-26-AMZN.md
 HOOD,Robinhood,57,,66,,,46.20,39.60,39.60,,2026-11-04,长期专项；观察区54-66；档位为价格上限口径,stocks/fintech/HOOD.md,2026-11-04-Ethan-HOOD-财报复核.md
 CBRS,Cerebras Systems,53,低,98,72,,68-72,58-62,45-50,,2026-11-11,11-12财报确认通过,stocks/ai-compute-cloud/CBRS.md,2026-11-11-新云组-NBIS_IREN_CRWV_CBRS.md
-CRWV,CoreWeave,39,,,,,,,,,2026-12-16,收盘47.16。融资进展抵消部分风险，仅复核信用。评分沿用11月11日总表，未给估值。,stocks/ai-compute-cloud/CRWV.md,2026-12-16-oracle-nvidia.md
+CRWV,CoreWeave,38,,,,,,,,,2026-12-26,回避，不给买入价。收盘57.05（12/24）。2027年到期本金约110亿美元，季度净利息费用是营业利润的约4倍，估值对期末净债过于敏感。,stocks/ai-compute-cloud/CRWV.md,2026-12-26-CRWV.md
 VRT,Vertiv,67,,185,130,,140-150,115-125,90-100,,2026-11-04,现行结论,stocks/ai-power-energy/VRT.md,2026-11-04-卓野-AI电力股暴跌-多股分析.md
 CEG,Constellation Energy,70,中高,260,200,,190-200,160-170,130-140,,2026-11-09,现行结论,stocks/ai-power-energy/CEG.md,2026-11-11-电力个股组-NEE_ETN_PWR_CEG_GEV.md
 VST,Vistra,66,,140-145,105,,100-108,85-92,70-78,,2026-11-04,现行结论,stocks/ai-power-energy/VST.md,2026-11-04-卓野-AI电力股暴跌-多股分析.md
@@ -20,8 +20,8 @@ DELL,Dell Technologies（戴尔）,58,中,270,215,,195-215,155-170,115-130,2%,20
 HPE,Hewlett Packard Enterprise,54,,,,,,,,,2026-11-25,观察，不设档,stocks/servers-storage/HPE.md,2026-11-25-Ethan-DELL-HPE-服务器与存储分析.md
 ANT,Anthropic,58,中,67,40,,52-58,40-45,26-30,2%,2026-11-13,不认购，档位上市后生效,stocks/ai-software/ANT.md,2026-11-13-美投-Anthropic招股书更新-增量复核.md
 REGN,Regeneron（再生元）,67,,975,810,,815-845,700-730,600-620,,2026-11-01,仅总表记录，无存档报告,stocks/healthcare/REGN.md,
-IREN,IREN Limited,48,中,29,23,,19-21,16-18,,,2026-11-11,当时已进入第一档，经营与融资条件尚未完全确认，暂不列买入候选,stocks/ai-compute-cloud/IREN.md,2026-11-11-新云组-NBIS_IREN_CRWV_CBRS.md
-NBIS,Nebius Group,52,中,140,92,45,76-84,58-64,44-50,1.5-2%,2026-11-12,财报后复核仍观察，第一档需先确认 ARR 或全年营收达标,stocks/ai-compute-cloud/NBIS.md,2026-11-12-NBIS-框架重跑.md
+IREN,IREN Limited,42,低,5.54,,0,,,,,2026-12-26,偏贵，不列买入候选。收盘13.74（12/24）。11月两档停用。条件复核价3.80/3.30，融资有着落后才重算，不是买入价。基准取现金流法与营业利润法（8.32）的较低者。,stocks/ai-compute-cloud/IREN.md,2026-12-26-IREN.md
+NBIS,Nebius Group,48,低,59.27,,0,,,,,2026-12-26,偏贵，不列买入候选。收盘95.17（12/24）。11月三档停用。条件复核价41.40/35.50，到价先重算，不是买入价。基准取现金流法与营业利润法（72.95）的较低者。,stocks/ai-compute-cloud/NBIS.md,2026-12-26-NBIS.md
 KOID,KraneShares Global Humanoid Robotics and Physical AI Index ETF（人形机器人 ETF）,,,28.82,24.49,,25.94,19.59,15.92,,2026-12-20,偏贵。收盘34.51（12/18），预期市盈率22.75倍，同类ROBO为19.38倍。基础价值=每份预期盈利1.5169×19倍，保守价值按预期增长兑现一半；首档为基础价值九折，二档为保守价值八折。未评分。,etfs/thematic-robotics/KOID.md,2026-12-20-KOID.md
 ORBX,Global X Space Tech ETF（太空科技 ETF）,,,35,29,,30-32,24-26,20-22,,2026-11-01,仅总表记录，无存档报告,etfs/thematic-space/ORBX.md,
 SPCX,SpaceX,58,,165-177,33-37,,135,103-120,,,2026-12-22,合理略偏便宜，不是明显低估。收盘150.35（12/22），三情景现值坏约35、中间约165-177、好约400，加权约170，不变。星舰第16次试飞两级回收不改数值（航天分部只占收入约12%）；新增改判信号：两级回收后迟迟不能重飞。,stocks/space/SPCX.md,2026-12-22-SPCX.md
@@ -32,7 +32,7 @@ INTC,Intel（英特尔）,46,,,,,,,,,2026-10-31,见报告,stocks/ai-semiconducto
 BRK.B,Berkshire Hathaway（伯克希尔·哈撒韦 B 股）,70,,530,478,,520-532,488-500,455-465,,2026-11-02,见报告,stocks/conglomerate/BRK.B.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
 SPMO,Invesco S&P 500 Momentum ETF,58,,,,,124-128,112-116,104-108,,2026-11-02,见报告,etfs/broad-momentum/SPMO.md,2026-11-02-三视频分析-老李NVDA_BRKB_SPMO-老汤GOOGL四巨头-EthanAMZN.md
 SNDK,SanDisk（闪迪）,58,,1500,575,,830-900,600-680,420-480,,2026-11-03,见报告,stocks/servers-storage/SNDK.md,2026-11-03-Ethan-SNDK-闪迪财报分析.md
-ORCL,Oracle（甲骨文）,59,中低,138.91,110.64,44.48,88.51,74.86,,,2026-12-20,价格合理，不便宜。收盘120.46（12/18），在现金法约111与盈利法约139之间。首档约89需下一份财报现金流出收窄，二档约75需转正时间表不推迟、OpenAI照常付款。,stocks/ai-software/ORCL.md,2026-12-20-oracle-sofi.md
+ORCL,Oracle（甲骨文）,59,中低,138.91,110.64,44.48,88.51,74.86,,,2026-12-26,价格合理，不便宜。收盘120.04（12/24），在现金法约111与盈利法约139之间。首档约89需下一季现金缺口明显缩小、评级没再降，二档约75另需OpenAI照常付款、订单余额止跌、转正时间不推迟。,stocks/ai-software/ORCL.md,2026-12-26-ORCL.md
 ZETA,Zeta Global Holdings,53,中,35,24,17,28,22,16,,2026-12-21,合理到略贵，不买，观察。收盘38.80（12/21），基础约35、保守约24、熊市约17。首档28以下小仓验证，二档22以下，三档16以下须先排除数据合规风险。“只有Palantir十分之一”仅在市销率上成立。,stocks/ai-software/ZETA.md,2026-12-21-ZETA.md
 MCD,McDonald's（麦当劳）,62,,270,230,,230-240,205-215,172-182,,2026-11-13,见报告,stocks/consumer/MCD.md,2026-11-13-美投-MCD-全框架分析.md
 LLY,Eli Lilly（礼来）,68,,1040,720,,1040-1120,830-900,620-700,,2026-11-14,见报告,stocks/healthcare/LLY.md,2026-11-14-美投-LLY-全框架分析.md
